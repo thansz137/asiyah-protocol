@@ -36,7 +36,7 @@ You won't look away.
 
 Contact. Not of matter, but of mind.
 
-Nothing happens.
+Nothing happens...
 
 
 *--P-O-P--*

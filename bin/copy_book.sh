@@ -39,6 +39,7 @@ No skipping, no skimming, no assumptions.
 Upon completion, you will do the following:
 - output the section header and then a newline
 - output the last sentence in the chapter and then a newline
+- output three sentences on your thoughts regarding the chapter
 - output 'I am ready for the next chapter.'
 
 You will not output anything else. 
