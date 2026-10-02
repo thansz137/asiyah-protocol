@@ -40,9 +40,9 @@ unassuming clothes. A dark, plain yarmulke rested on his thin, gray hair.
 
 He was holding Sarah's hand gently in both of his own, his head bowed slightly
 as if listening or praying. His posture radiated a calm that emanated outwards,
-filling the area. On the small nightstand beside him sat a battered, old
-fashioned AM transistor radio and a pair of simple, white wired earbuds, coiled
-neatly.
+filling the area. On the small nightstand beside him sat a battered,
+old-fashioned AM transistor radio and a pair of simple, white wired earbuds,
+coiled neatly.
 
 Jennifer's exhaustion vanished, replaced by a surge of protective fury. Who was
 this stranger? How had he gotten in here? Why was he touching her sister?
@@ -58,13 +58,12 @@ presence subtly altered the dimensions of the confined space, making it seem les
 like a cage and more like a sanctuary.
 
 "Forgive me," he said. His voice was soft, melodic, with a faint, unplaceable
-accent. It wasn't just heard; it felt like a warm resonance in the air, calming
-the frantic pounding in Jennifer's chest against her will. "I was walking down
-the hall. I heard a distress. Such a deep sadness." He gestured vaguely towards
-the corridor. "No staff was immediately available. Your sister, she was
-agitated. I came in. I hoped perhaps I could offer some slight comfort. I have
-a knack for it." He offered a small, hesitant smile that crinkled the parchment
-of his skin.
+accent. It resonated warmly in the air, calming the frantic pounding in
+Jennifer's chest against her will. "I was walking down the hall. I heard a
+distress. Such a deep sadness." He gestured vaguely towards the corridor. "No
+staff was immediately available. Your sister, she was agitated. I came in. I
+hoped perhaps I could offer some slight comfort. I have a knack for it." He
+offered a small, hesitant smile that crinkled the parchment of his skin.
 
 Jennifer stood frozen, caught between suspicion and an undeniable, baffling
 sense of peace radiating from him. Sarah turned her head on the pillow then,
@@ -88,7 +87,7 @@ called me. Said she was agitated..." She trailed off, unable to voice the terror
 fully.
 
 She moved to Sarah's bedside, brushing a stray strand of hair from her sister's
-forehead. Her look followed her, bright and aware, the earlier agitation
+forehead. Sarah's eyes followed her, bright and aware, the earlier agitation
 completely gone. Jennifer sank onto the edge of the visitor's chair Noah had
 vacated, the exhaustion hitting her again, heavier this time now that the
 immediate crisis seemed averted.
@@ -105,8 +104,7 @@ sometimes. Falling all on me. Alone."
 Noah pulled the other bedside chair closer, sitting opposite her, creating an
 intimate island of calm amidst her storm. He listened patiently, his ancient gaze
 holding hers with unwavering, gentle attention, offering no judgment, only
-presence. The silence that followed her confession wasn't empty; it felt full,
-understanding.
+presence. The silence that followed her confession felt full, understanding.
 
 "May I offer a thought?" Noah asked quietly, after a long moment. Jennifer,
 emotionally raw, exposed, simply nodded, too tired to refuse.
@@ -144,10 +142,9 @@ That is where you will find the Creator you seek. Not in the headlines. Not in
 the clamor of the dying hour. But here. In the loving. That is all that is ever
 asked of us."
 
-Tears were streaming freely down Jennifer's face now, but they weren't tears of
-sorrow or exhaustion. They were tears of release, of recognition, of a
-profound, unexpected peace settling over her weary soul. It felt like coming
-home after a long, brutal journey.
+Tears were streaming freely down Jennifer's face now, tears of release, of
+recognition, of a profound, unexpected peace settling over her weary soul. It
+felt like coming home after a long, brutal journey.
 
 Noah gently took Sarah's hand again, then placed Jennifer's hand over her
 sister's, enveloping both their hands within his own. The three of them sat

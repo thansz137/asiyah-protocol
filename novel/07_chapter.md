@@ -12,14 +12,14 @@ The front wall dominated the room. A mosaic of projected maps and status bars
 tracked the pulse of the orbital network. Hundreds of billions of dollars in
 hardware drifting through the vacuum.
 
-Third shift was maintenance work. While the western hemisphere slept, Miller
+Third shift was maintenance work. While the Western Hemisphere slept, Miller
 and Chen ran the diagnostic scripts that kept the US space assets talking to
 the ground. It was usually a silent job, measured in the hum of cooling fans
 and the taste of stale coffee.
 
 The secure line on the console flashed crimson, shattering the calm. Miller
-snatched the receiver. It was the Director of Operations. He didn't sound
-groggy. He sounded cornered.
+snatched the receiver. It was the Director of Operations, and he sounded
+cornered.
 
 "Initiate a priority lockout on the Fermi telescope. Sever the public data
 stream immediately. Then slew the instrument to these coordinates."
@@ -58,14 +58,18 @@ photon here. A photon there. Painted onto the map over weeks.
 
 The screen flooded white.
 
-The readout didn't show the random scatter of a dying star or a black hole. It
-showed rigid, repeating peaks. Hard geometry in the noise. Perfect intervals.
+Instead of the random scatter of a dying star or a black hole, the readout
+showed rigid peaks in tight clusters, with deliberate pauses between them.
+
+There was order in the noise.
 
 Chen stopped tapping his desk. He leaned in, nose inches from the glass. The
-blood drained from his face. "That's impossible. That is a carrier wave."
+blood drained from his face. "That's impossible. That's not a pulsar."
 
 Miller stared at the pattern. It was too clean. Too precise. "Director," he
 croaked. "We have a signal lock. It's... it's artificial."
+
+Silence.
 
 "Director?" Miller said. "Do you copy?"
 

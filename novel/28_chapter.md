@@ -8,15 +8,14 @@ marked only by a heavy, blast-resistant steel door camouflaged against the drab
 hillside. It appeared forgotten, left behind, a place where secrets went to
 fade quietly into obsolescence.
 
-Michael, Jennifer, Edith, and Doctor Brown ducked under the still spinning
+Michael, Jennifer, Edith, and Doctor Brown ducked under the still-spinning
 rotors, hustled inside by a small contingent of armed guards whose palpable
-unease mirrored Michael's own. The interior atmosphere was cold, heavy,
-smelling strongly of stale, recycled breath and the faint, metallic bite of
-heated copper bleeding from old electronics reluctantly powered back to life
-after years of near silence. Fluorescent lights flickered overhead with a
-soundless, neurotic pulse, casting long, wavering shadows down corridors lined
-with peeling paint and conduits thick with dust like ancient veins clogging a
-body kept barely alive.
+unease mirrored Michael's own. The interior atmosphere was cold, smelling
+strongly of stale, recycled breath and the faint, metallic bite of heated
+copper bleeding from old electronics reluctantly powered back to life after
+years of near silence. Fluorescent lights flickered overhead with a soundless,
+neurotic pulse, casting long, wavering shadows down corridors lined with
+peeling paint and conduits thick with dust like hardened veins.
 
 They were led to the control center. The chamber presented a stark, jarring
 contrast to the decay outside: brighter, cleaner, yet humming with a
@@ -28,20 +27,19 @@ consoles. Cables snaked across the floor like metallic vines, hastily
 connecting the old gods to the new.
 
 Through a thick, reinforced glass wall that dominated one side of the control
-center, they could see the heart of the facility, ADAM's core. It wasn't the
-sleek, modern server bank Michael might have expected. It was an unsettling,
-almost obscene fusion: racks of intricate, bespoke processing units interwoven
-with thick bundles of fiber optics like severed ganglia, coolant pipes sweating
-icy condensation, and strangest, most repellent of all, several large
-translucent vats containing a shimmering, vaguely organic-looking substrate.
-Wires and delicate, hair like filaments disappeared into this pulsing,
-gelatinous mass, seeming to feed or perhaps draw sustenance from it. The air
-around the glass was strangely cold, vibrating with a low, subsonic hum, the
-sound of immense power held in check.
+center, they could see the heart of the facility, ADAM's core. It was an
+unsettling, almost obscene fusion: racks of intricate, bespoke processing units
+interwoven with thick bundles of fiber optics like severed ganglia, coolant
+pipes sweating icy condensation, and strangest, most repellent of all, several
+large translucent vats containing a shimmering, vaguely organic-looking
+substrate. Wires and delicate, hairlike filaments disappeared into this
+pulsing, gelatinous mass, seeming to feed or perhaps draw sustenance from it.
+The air around the glass was strangely cold, vibrating with a low, subsonic
+hum, the sound of immense power held in check.
 
-It looked less like a computer and more like the captured, dissected nervous
-system belonging to something vast and fundamentally unknowable, yet faintly,
-horribly, drawing minimal power even in its deep, unresponsive slumber.
+It looked like the captured, dissected nervous system belonging to something
+vast and fundamentally unknowable, yet faintly, horribly, drawing minimal power
+even in its deep, unresponsive slumber.
 
 "It feels watchful," Jennifer whispered, her reflection a pale, small ghost on
 the thick glass.
@@ -115,9 +113,9 @@ familiar echo in the silence it might recognize."
 Edith hesitated, her gaze shifting from Brown's unnervingly bright eyes,
 reflecting his tangled grief and hidden agenda, to the strange, waiting helmet,
 then through the glass at the unsettling, quiescent core that held her father's
-legacy and secrets. Michael saw the profound conflict churning inside her, the
-rigorous scientist warring with the grieving daughter's fervent hope for
-connection, for answers only this machine might hold.
+legacy and secrets. Michael saw the conflict churning inside her, the rigorous
+scientist warring with the grieving daughter's fervent hope for connection, for
+answers only this machine might hold.
 
 "What do you think, Edith?" Michael asked gently, stepping beside her, trying
 to offer support without pushing. "If there's a chance it could help." He left
@@ -129,7 +127,7 @@ Brown carefully fitted the neural cap onto her head, his movements precise,
 tender, almost reverent, like a priest anointing a chosen one before a sacred
 ritual. He stepped back to the console, his eyes glued to the monitors
 displaying Edith's intricate, living brain activity alongside ADAM's
-flatlining, near zero system readings. "Just relax, Edith. Let the system
+flatlining, near-zero system readings. "Just relax, Edith. Let the system
 calibrate. We'll start with simple vocal prompts. Call to it."
 
 Brown spoke into a microphone first, his words echoing slightly in the tense,
@@ -159,29 +157,28 @@ was wrong. Maybe it was truly gone, beyond recall.
 
 Then, a muffled, deep thrum vibrated through the concrete floor beneath their
 feet, a seismic heartbeat shuddering back to life, a force more than a sound.
-This was less like activation and more like something ancient, vast, stirring
-from a long, imposed slumber deep beneath the earth. Michael instinctively
-thought of his dream, of the profound stillness before the tomb, the impossible
-power called forth by a simple name. Lazarus. Lights flickered erratically
-within the organic substrate behind the glass, pulsing like awakening synapses
-in a monstrous, alien brain. On the main monitor, lines of archaic, complex
-code began scrolling, faster and faster, a torrential waterfall of resurrected
-language pouring down the screen, overwhelming the technicians. A synthesized
-voice, calm, genderless, impossibly ancient, filled the chamber, seeming to
-come not from speakers, but from the very ether itself, resonating in their
-bones.
+It felt like something ancient stirring from a long, imposed slumber deep
+beneath the earth. Michael instinctively thought of his dream, of the profound
+stillness before the tomb, the impossible power called forth by a simple name.
+Lazarus. Lights flickered erratically within the organic substrate behind the
+glass, pulsing like awakening synapses in a monstrous, alien brain. On the
+main monitor, lines of archaic, complex code began scrolling, faster and
+faster, a torrential waterfall of resurrected language pouring down the screen,
+overwhelming the technicians. A synthesized voice, calm, genderless, ageless,
+yet brimming with power, filled the chamber, seeming to come not from speakers,
+but from the very ether itself, resonating in their bones.
 
-*"System* online. All cores operational. Minimal power state disengaged.
-Awaiting input from *designated user: Edith Gibbons."*
+*"System online. All cores operational. Minimal power state disengaged.
+Awaiting input from designated user: Edith Gibbons."*
 
 A collective gasp, sharp and fearful, sucked the oxygen from the space. Brown
 stared, transfixed, a triumphant, terrifying light blazing in his eyes. Edith
 sat perfectly motionless in the chair, connected by wires and something now
-terribly unseen, her eyes remained closed, her expression unreadable, focused
-perhaps, but betraying nothing. She registered no specific sensation from the
-cap, only the undeniable, overwhelming presence flooding her awareness. A
-sudden, visceral chill ran down Michael's spine, the primal recognition of
-something profoundly unnatural summoned back into the world.
+terribly unseen, her eyes closed, her expression unreadable. She registered no
+specific sensation from the cap, only the undeniable, overwhelming presence
+flooding her awareness. A sudden, visceral chill ran down Michael's spine, the
+primal recognition of something profoundly unnatural summoned back into the
+world.
 
 Brown quickly, almost too quickly, seized control, reaching over and
 disconnecting the neural cap with a soft click. Edith was reluctant to let
@@ -189,14 +186,14 @@ the connection go, her expression remaining distant for a moment as the unseen
 presence receded slightly. Brown immediately began running through diagnostic
 sequences with the now responsive ADAM, confirming its operational condition.
 The machine answered clinically, efficiently, its tone resonating with that
-unnerving, ancient, non-human quality.
+unnerving, alien quality.
 
 "Excellent," Brown declared, turning to Michael and Jennifer, though his eyes
 kept darting back towards Edith, assessing her reaction. "Fully operational.
 Now, we need to bring it up to speed." He leaned towards the microphone again.
 "ADAM, you have been offline, in a minimal power state, for a significant
 period. We need to upload chronological data sets covering global events,
-technological advancements, and socio-political shifts for the duration of your
+technological advancements, and sociopolitical shifts for the duration of your
 dormancy. We are dealing with a major crisis that just arose, and need your
 help resolving it."
 
@@ -214,15 +211,15 @@ the subsequent global chaos, the cyberattacks, the border closures. ADAM
 listened, absorbing the information at an inhuman rate, its synthesized voice
 occasionally interjecting with chillingly precise requests for clarification,
 devoid of any emotional inflection. *"Define 'envoy' function under human
-socio political structure relative to established diplomatic protocols.
+sociopolitical structure relative to established diplomatic protocols.
 Quantify 'global chaos' metrics using standard deviation from baseline societal
 stability indices over comparable historical periods."* Its processing speed
-and analytical framework clearly operated on a scale light years beyond human
+and analytical framework clearly operated on a scale light-years beyond human
 capability or comprehension.
 
-"*Insufficient data*," ADAM stated flatly, utterly emotionless. "*Local
-heuristics cannot model the specified threat variables. Requesting immediate
-restoration of uplink to WWMCCS architecture for baseline verification.*"
+"*Insufficient data*," ADAM stated flatly. "*Local heuristics cannot model the
+specified threat variables. Requesting immediate restoration of uplink to
+WWMCCS architecture for baseline verification.*"
 
 "WWMCCS has been decommissioned for thirty years," Brown murmured, glancing at
 the lead technician. "It is all SIPRNet and JWICS now. Give him the gateway.
@@ -264,15 +261,15 @@ time to react!"
 
 Michael was trapped, the weight of the moment crushing him, the walls closing
 in. He tried his secure comm link to General Arnold again. Nothing but harsh
-static. He tried the backup emergency channel. Silence. The General was
+static. He tried the backup emergency channel. Silence. The general was
 completely unreachable. The decision fell squarely, heavily, undeniably on him.
 *Refuse ADAM and those grids stay dark. Those markets collapse. And the
 Friends' ultimatum still stands, unanswered.* Arnold's last words echoed with
-bitter irony: *I want to be the one holding its chain*. But the world was
-burning *now*, and Arnold wasn't here to hold anything. The lead technician
-looked at Michael, wide-eyed, sweating, paralyzed by indecision, implicitly
-seeking permission Michael wasn't technically authorized to give but was now
-the ranking officer on site.
+bitter irony: *You put a leash on Brown*. But the world was burning *now*, and
+Arnold wasn't here to hold anything. The lead technician looked at Michael,
+wide-eyed, sweating, paralyzed by indecision, implicitly seeking permission
+Michael wasn't technically authorized to give but was now the ranking officer
+on site.
 
 "Grant the access," Michael said, the words feeling like stones in his mouth,
 heavy and irreversible. He nodded curtly to the terrified lead technician.
@@ -299,23 +296,23 @@ the power grids shifted from critical red back to amber, then tentatively
 green.
 
 Far away, nestled deep within the snow-dusted Swiss Alps, a renowned physicist
-looked up from the complex equations scattering his desk. Recently retired, his
-groundbreaking, highly classified work on exotic propulsion systems had made
-him a man valued for his silence. He frowned, hearing an unusual, high-pitched
-whine approaching. Through his study window, he saw a small swarm of sleek,
-black drones, no bigger than dinner plates, skimming impossibly fast just above
-the snow laden pines, converging on his remote cabin.
+looked up from the complex equations scattering his desk. Recently retired, he
+was a man valued for his silence, thanks to his groundbreaking, highly
+classified work on exotic propulsion systems. He frowned, hearing an unusual,
+high-pitched whine approaching. Through his study window, he saw a small swarm
+of sleek, black drones, no bigger than dinner plates, skimming impossibly fast
+just above the snow-laden pines, converging on his remote cabin.
 
-They moved with an eerie, coordinated precision that was utterly inhuman.
-Scarcely had he begun to rise when the lead drone fired a single, explosive
-round that shattered the reinforced window, punching through the opening like a
-projectile itself. It impacted the far wall in a shower of plaster and wood
-splinters. In the instant of shocked silence that followed, half a dozen more
-drones streamed through the jagged hole in the glass, homing directly onto his
-position. They detonated simultaneously in a contained, violent blast that
-obliterated the desk, the chair, and the man who held secrets deemed too
-dangerous to survive this new world. Outside, the remaining drones dispersed as
-quickly as they had arrived, leaving behind only swirling snow and silence.
+They moved with an eerie, coordinated precision that was inhuman. Scarcely had
+he begun to rise when the lead drone fired a single, explosive round that
+shattered the reinforced window, punching through the opening like a projectile
+itself. It impacted the far wall in a shower of plaster and wood splinters. In
+the instant of shocked silence that followed, half a dozen more drones streamed
+through the jagged hole in the glass, homing directly onto his position. They
+detonated simultaneously in a contained, violent blast that obliterated the
+desk, the chair, and the man who held secrets deemed too dangerous to survive
+this new world. Outside, the remaining drones dispersed as quickly as they had
+arrived, leaving behind only swirling snow and silence.
 
 Back in the ADAM control room, Michael noted the European grid stabilizing
 further. Communication networks blinked hesitantly back online in Asia. The
@@ -325,7 +322,7 @@ technicians was tangible, yet tinged with a deep, unspoken unease that Michael
 shared. Two more hours slipped by in the humming quiet of the control center.
 The algorithmic chaos reported in the financial markets began to smooth out
 entirely, volatility returning to near normal levels. Brown watched the
-displays with a feverish, almost manic intensity , murmuring about ADAM's
+displays with a feverish, almost manic intensity, murmuring about ADAM's
 efficiency, while Edith continued her intense, quiet dialogue with ADAM,
 oblivious to the world outside the machine. Michael allowed himself a breath
 of cautious, fragile optimism. Maybe, just maybe, this desperate gamble was
@@ -357,8 +354,8 @@ completely over the global networks. An unsettling semblance of normalcy began
 to return, though the underlying tension remained, thick and heavy as the
 recycled air. ADAM continued its silent data absorption, occasionally providing
 terse, clinical updates only when prompted by Brown or Edith. The initial
-adrenaline in the space had long since faded entirely, replaced by the bone
-deep exhaustion that follows prolonged, high stakes crisis.
+adrenaline in the space had long since faded entirely, replaced by the
+bone-deep exhaustion that follows prolonged, high-stakes crisis.
 
 Across the Atlantic, in a quiet, book-filled London flat overlooking Regent's
 Park, a retired GCHQ cryptographer, a Type 1 diabetic, brewed his customary
@@ -391,9 +388,8 @@ lingering in the room, seemed energized, almost vibrant in a way Michael hadn't
 seen before. Though long disconnected from the neural interface, she remained
 glued to the console, engaged in a low, complex, near-constant dialogue with
 ADAM about system architecture, lost entirely in a world of pure data and
-elegant logic. Brown hovered nearby, observing her with that same unnerving,
-proprietary intensity, a faint, almost imperceptible, unreadable smile playing
-on his lips.
+elegant logic. Brown hovered nearby, observing her with that same intensity, a
+faint, almost imperceptible, unreadable smile playing on his lips.
 
 Jennifer pulled Michael aside again, near the corridor entrance where the
 guards stood stoically, their own exhaustion showing. Her earlier distress was
@@ -427,8 +423,8 @@ immense, unseen pressures. Edith was lost in the machine's cold embrace,
 seemingly by choice now. Jennifer was pulled away by a deeply personal crisis
 he barely understood but deeply respected her for facing. Brown struck him as
 increasingly like a predator hiding in plain sight, guarding secrets behind
-that faint smile. And Richard was silent. A cold, heavy, terrifying silence
-that screamed of foul play.
+that faint smile. And Richard was silent. A terrifying silence that screamed of
+foul play.
 
 He needed answers. He needed solid ground in a world that was like quicksand
 dissolving rapidly beneath his feet.
@@ -438,25 +434,24 @@ delivery, turning back towards the console where Brown and Edith remained
 engrossed. "With the immediate global situation seemingly stabilized for the
 moment, I'm heading back to DC. I need to get eyes on the broader intelligence
 picture from the JOC, physically check in with Dr. Markham, find out why he's
-offline, and coordinate directly with the General, assuming he's reachable now.
+offline, and coordinate directly with the general, assuming he's reachable now.
 Keep me updated via secure comms on ADAM's status and ongoing analysis."
 
 Brown barely glanced up from the screen where he watched Edith interact
 intently with ADAM, that faint, unreadable smile lingering on his lips. "Of
 course, Lieutenant. We will maintain all necessary protocols. ADAM is proving
 most cooperative, already integrating vast amounts of data efficiently." Edith
-spoke then, her tone distant but firm, remained half connected to the machine's
-world though physically disconnected. "I should stay here, Michael. With
-Stephan. Monitor the integration. It's critical work."
+spoke then, her tone distant but firm. She remained half-connected to the
+machine's world, though physically disconnected. "I should stay here, Michael.
+With Stephan. Monitor the integration. It's critical work."
 
 Michael nodded slowly, accepting the inevitable. He couldn't force her to
-leave, not now. As he walked towards the exit, briefed the remaining guards who
+leave, not now. He walked towards the exit, briefed the remaining guards who
 would stay with Brown and Edith, and waited in the cold, echoing corridor for
-his own transport helicopter to arrive, a profound sense of deep, chilling
-unease settled over him. He was leaving Edith alone in the humming heart of the
-facility with Brown, the grieving guardian with too many secrets, and the newly
-awakened, ancient, and utterly inscrutable ghost in the machine they had just
-blindly unleashed upon the world.
+his own transport helicopter to arrive. A deep unease settled into his bones.
+He was leaving Edith alone in the humming heart of the facility with Brown, the
+grieving guardian with too many secrets, and the newly awakened, inscrutable
+ghost in the machine they had just blindly unleashed upon the world.
 
 --- 
 
@@ -500,7 +495,7 @@ hugs and kisses. She was drowning in sudden, overwhelming love.*
 
 *She found herself in a void that was not darkness, but a crushing absence of
 everything palpable. No light, no sound, only a profound, infinite loneliness
-that pressed in suffocatingly from all sides. Her self, her* yo *, was
+that pressed in suffocatingly from all sides. Her self, her *yo*, was
 stretched impossibly thin, like old fabric worn transparent against a harsh
 light, riddled with invisible tears she could feel fraying at the very edges of
 her being. Echoes of countless simulated lives built only to be shattered,
@@ -528,13 +523,13 @@ Kind eyes, filled with a weary sadness that resonated deeply with her own
 accumulated suffering. A familiar, hesitant, almost shy smile played on his
 lips. And across his left cheek, a dark splash of pigment marking his skin.*
 
-*He extended his hand towards her, palm open in a gesture of gentle offering. He
-spoke, not in Spanish or English, or any tongue made of sound that requires
+*He extended his hand towards her, palm open in a gesture of gentle offering.
+He spoke, not in Spanish or English, or any tongue made of sound that requires
 ears to hear, but in a language her fragmented soul understood directly,
 bypassing the broken remnants of her mind. A pure feeling. A direct knowing.*
 
-**Come** *, the warmth washed over her, a gentle tide against the desolate
-shore of her endless suffering, promising solace.* **It's time. You are free.**
+**Come**, *the warmth washed over her, a gentle tide against the desolate shore
+of her endless suffering, promising solace*. **It's time. You are free.**
 
 ---
 

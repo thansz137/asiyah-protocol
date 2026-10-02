@@ -7,17 +7,15 @@ the chill of dedicated cooling systems. General Arnold's adjutant keyed in a
 code. The heavy door hissed open, and the officer retreated without a word,
 leaving Rich alone in the sterile silence.
 
-It felt less like an archive and more like a containment cell.
-
 He sat at the lone terminal, the silence pressing in, thick and expectant.
 Arnold wanted him to find something missed, a loose thread in the official
 story. Rich started where that story ended: the project's abrupt termination
-following Doctor Gibbons' death. Cause listed was cardiac arrest. Acute
-myocardial infarction. Stress-induced. Case closed. A neat, tidy explanation.
+following Dr. Gibbons' death. Cause listed was cardiac arrest. Acute myocardial
+infarction. Stress-induced. Case closed. A neat, tidy explanation.
 
 But the digital footprint beneath the official narrative was messy, fragmented.
 Access logs showed whole directories wiped or heavily redacted in the weeks
-*after* Dr. Gibbons's death. Authorization codes pointed mostly to Doctor
+*after* Dr. Gibbons' death. Authorization codes pointed mostly to Doctor
 Brown, but also to automated system purges that were too clean, too surgically
 precise. Rich leaned back, rubbing his tired eyes. He began pulling keyword
 searches, cross-referencing project milestones with personnel logs and facility
@@ -27,7 +25,7 @@ reconstruct a truer skeleton.
 Eventually, he compiled a list of video entries, a grim catalog of violation.
 Two scientists led the experiments. The first was a man with a distinctive
 birthmark, Doctor Gibbons. Kindness softened his features, but the animals'
-distress clearly weighed on him. Richard recognized him immediately as Edith's
+distress clearly weighed on him. Rich recognized him immediately as Edith's
 father. She had shown him a picture once, speaking with a mixture of pride and
 sorrow. She even mentioned his nickname... Patches.
 
@@ -82,8 +80,8 @@ into a weighted function. Rich watched as ADAM mastered the complex motor
 skills required, calculating the precise arc of a pounce and the
 micro-adjustments for balance. The system suppressed the cat's natural startle
 response, forcing a terrifying, unnatural stillness as it waited. And waited.
-Finally, it executed a perfect, lethal strike on a mechanical target. It wasn't
-just learning how to hunt. It was integrating the will to kill.
+Finally, it executed a perfect, lethal strike on a mechanical target. It was
+integrating the will to kill.
 
 The canine logs were the hardest to watch. The subject was a Belgian Malinois,
 a breed wired for loyalty. Once ADAM established the baselines, it hijacked
@@ -122,12 +120,12 @@ as tentacles hammered out the answers. Not sequential. Simultaneous. A staccato
 drumroll of distributed intelligence.
 
 Sickness and fascination warred within him. He glanced at the timestamp in the
-corner of the feed: *February 14, 1994*. The realization made him dizzy. This
-wasn't just advanced. It was impossible. Decades ago, while the rest of the
-world was still learning to crawl digitally, Brown and Gibbons had cracked the
-neural code. The findings were light-years beyond anything in the modern
-commercial sector. But the animals were the defining transgression. The sheer
-violation recorded in the logs made him ashamed of his own species.
+corner of the feed: *February 14, 1994*. The realization made him dizzy. For
+its time, the work was impossible. Decades ago, while the rest of the world
+was still learning to crawl digitally, Brown and Gibbons had cracked the neural
+code. The findings were light-years beyond anything in the modern commercial
+sector. But the animals were the defining transgression. The sheer violation
+recorded in the logs made him ashamed of his own species.
 
 He resumed the hunt and found a video disguised as a temporary cache file. When
 the feed loaded, the air left his lungs. The subject wasn't an animal. It was a
@@ -150,18 +148,17 @@ He forced himself to watch. The questioning was cold and procedural, ignoring
 the woman's inarticulate terror. They presented neutral items first. Then they
 introduced personal triggers to force an emotional spike. Brown ignored the
 subject's distress. He pushed the interface deeper. When her breathing
-faltered, a researcher mechanically tilted her chin to open her airway. It
-wasn't mercy. It was maintenance to prolong the data feed. Finally, the
+faltered, a researcher mechanically tilted her chin to open her airway, not as
+an act of mercy, but as maintenance to prolong the data feed. Finally, the
 monitors flared in chaotic protest before extinguishing into a single, flat
 line.
 
-Rich turned and vomited into the wastebasket. A raw, choking heave. This wasn't
-research. It was the sterile, methodical dismantling of a human being. Brown
-hadn't even looked at her as she died. He was too busy analyzing the data
-stream.
+Rich turned and vomited into the wastebasket. A raw, choking heave. What he had
+watched was the sterile, methodical dismantling of a human being. Brown hadn't
+even looked at her as she died. He was too busy analyzing the data stream.
 
 Rich wiped his mouth and sat back down. Nausea gave way to cold anger. He
-queried the date of Gibbons's death, filtering for anomalies. He found a
+queried the date of Gibbons' death, filtering for anomalies. He found a
 massive file buried inside a system crash dump, masked as
 `CORRUPT_SECTOR_DATA`. When he forced it open, the true header appeared.
 `PATCHES_LAST`.
@@ -172,7 +169,7 @@ He clicked play. The camera angle was identical to the previous log. It was the
 same sterile room where Alma had died. Doctor Gibbons walked into frame alone,
 his face etched with a terrible, priestly resolve.
 
-"This log is for the record." Dr. Gibbons's voice was firm but strained.
+"This log is for the record." Dr. Gibbons' voice was firm but strained.
 "Stephan and I disagree on the next phase. Human trials cannot proceed
 involving civilians. The first subject must be one of us. It has to be me."
 
@@ -201,14 +198,15 @@ Edith. Did Arnold know?
 
 ADAM killed them. Alma. Gibbons. For Alma, the logs proved a violation. Her
 mind was forced open to an alien presence. Gibbons died in the same chair. Rich
-suspected the same fate. Had he been hollowed out too? This wasn't conventional
-AI. It was a sleeping intelligence that harvested human minds.
+suspected the same fate. Had he been hollowed out too? ADAM was a sleeping
+intelligence that harvested human minds.
 
 He had to warn Michael. Urgently. But the silence in the room suddenly felt
-hostile. He had seen things he wasn't supposed to see. He wasn't just a
-researcher anymore. He was a loose end. If something happened to him... if he
-disappeared like the logs... the truth would die in this room. He needed a
-contingency.
+hostile. He had seen things he wasn't supposed to see. He was a loose end now.
+If something happened to him... if he disappeared like the logs... the truth
+would die in this room. 
+
+He needed a contingency.
 
 Rich fled the vault, leaving the horror behind. He fought rising vertigo as he
 navigated the corridors until he found a terminal in a quiet alcove. He typed a
@@ -219,7 +217,7 @@ ink.
 Below that, he wrote a lie.
 
 *"Mike, crazy times. Let's get the families together for dinner again when this
-blows over. -Rich"*
+blows over. -Rich."*
 
 It was a calculated risk. They had never had dinner. They had barely spoken
 about their lives. But Rich had noticed the chipped wood frame on Michael's
@@ -229,7 +227,7 @@ look at the frame.
 
 Rich grabbed a blank scrap of paper. Hand shaking, he scribbled the truth.
 
-*Brown lied. Patches didn't die of a heart attack. He linked SOLO after Brown
+*Brown lied. Patches didn't die of a heart attack. He linked solo after Brown
 ran fatal human trials. ADAM killed him. Brown covered it up. Video logs exist.
 Don't trust Brown. DON'T START ADAM.*
 

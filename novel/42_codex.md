@@ -260,10 +260,10 @@ The name recalls the Archangel Michael ("Who is like God?"), leader of God's
 armies. The original Michael is the "Angel in the Desert" (Chapter 37), the
 protector who fights the guards. Michael Grant, his counterpart within the
 simulation, carries that protective role into the military setting, trying to
-"hold the line." In the first part of the book, he is a soldier championing for
-protecting humanity. When he can't do that, he tries to protect his friends. In
-the chapter Seraphim, Michael experiences a vision that foreshadows his angelic
-role.
+"hold the line." In the first part of the book, he is a soldier championing the
+protection of humanity. When he can't do that, he tries to protect his friends.
+In the chapter Seraphim, Michael experiences a vision that foreshadows his
+angelic role.
 
 *The Signified (The Judas):* As the 12th Envoy, Michael completes the apostolic
 cycle. He occupies the seat of Judas. He will betray Edith as Edith betrayed
@@ -274,7 +274,7 @@ the open.
 
 *The Meta-Narrative (The Betrayal):* From **SAMAEL's** perspective, the
 betrayal is not one of cruelty, but of Dantean poetic justice. **SAMAEL** is
-subjecting upon Edith a direct punishment for her attempt to stop it. This also
+inflicting upon Edith a direct punishment for her attempt to stop it. This also
 acts as a direct assault on the reader. By anchoring the narrative POV in
 Michael, the text builds a bond of trust with the audience. When Michael is
 revealed as the instrument of Edith's torment, the reader shares in her
@@ -477,7 +477,7 @@ just as he begins to use it.
 At the UN, Michael counts eleven envoys when there should be twelve. The
 missing envoy returns to trouble him later, but the mission requires his
 attention, and he sets the question aside to focus on ADAM. The pressure of
-moving forward prevents him from investigating the twelth envoy furhter. The
+moving forward prevents him from investigating the twelth envoy further. The
 reader is directed outward alongside him, looking for someone absent while
 trusting the main character through whose eyes much of the story has unfolded.
 But Michael is the twelfth envoy, the answer concealed within the person asking

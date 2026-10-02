@@ -39,7 +39,7 @@ https://www.stjude.org/donate/donate-to-st-jude.html
 Your support will help children and their families navigate an incredibly
 difficult time in their lives. It can give hope to the sick and those who love
 them, when there might otherwise not be much else to hope for. In the best of
-cases, it can heal and breathe new life to a child.
+cases, it can heal and breathe new life into a child.
 
 Add your light to the world.
 

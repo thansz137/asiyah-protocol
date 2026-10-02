@@ -9,13 +9,13 @@ small space feel like a pressure vessel.
 
 "Thank you, sir."
 
-"Do not get comfortable. Did your team find anything else?" The General pitched
+"Do not get comfortable. Did your team find anything else?" The general pitched
 his voice low, a quiet, granular rumble that barely escaped his throat.
 
 Michael treaded carefully. "We audited the timeline, sir. We found the initial
 executive orders to reposition the Fermi Telescope. We also found identical
 movements from foreign assets. France. China. Russia." Michael met the
-General's gaze. It was a wall of granite. "We found the *what*, General. But we
+general's gaze. It was a wall of granite. "We found the *what*, general. But we
 could not find the *why*. There was no intelligence chatter. No intercepts. Just
 spontaneous, simultaneous orders from world leaders to look at the same patch
 of empty sky."
@@ -27,7 +27,7 @@ closer, invading the personal space between them, and lowered his tone to a
 flat, dead whisper.
 
 "Since you were so thorough, let me tell you what precipitated the orders."
-Arnold leaned in. The veins in his neck were cords of wire. "Your President had
+Arnold leaned in. The veins in his neck were cords of wire. "Your president had
 a dream."
 
 Michael blinked. "Sir?"
@@ -51,9 +51,9 @@ Arnold took a step closer, his eyes wide and unblinking. "If they can reach the
 Commander-in-Chief, they can reach anyone. The head of the NSA. The Joint
 Chiefs. Even you, Lieutenant."
 
-*Or yourself, General,* Michael thought. But he kept his face blank.
+*Or yourself, general,* Michael thought. But he kept his face blank.
 
-"After the signal arrived, the President started giving me intel on Todd
+"After the signal arrived, the president started giving me intel on Todd
 Miles," Arnold continued, pacing away. "He told me Miles had to be brought in.
 He is acting on instructions I cannot vet, from a source I cannot see."
 
@@ -79,7 +79,7 @@ dream, Lieutenant. Our enemy is ethereal. They know our biology, our math, our
 fears. We know nothing." Arnold's eyes locked onto Michael's. "That is not a
 tactical disadvantage. That is checkmate."
 
-Michael watched the General. This was a man who had signed deployment orders
+Michael watched the general. This was a man who had signed deployment orders
 for hundreds of thousands of soldiers. He had stared down nuclear brinkmanship.
 But now, the granite was cracking. His hands, usually steady as stone, trembled
 slightly as he adjusted his cuff links.
@@ -96,7 +96,7 @@ second, and when he opened them, the soldier was back.
 "The cat is out of the bag, Lieutenant. We are racing the news agencies now,
 not just the aliens. We need to understand the message before the leak breaks
 and global panic sets in." Arnold's voice was crisp again. Operational. "The
-President is quarantined from Miles until the UN summit. In the interim, a
+president is quarantined from Miles until the UN summit. In the interim, a
 select group has been cleared for direct contact to conduct an assessment. You
 are on that list, Grant."
 

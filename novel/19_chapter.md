@@ -2,8 +2,8 @@
 
 The amphetamines sat in Michael's stomach like a swallowed battery. He felt a
 chemical hum under his skin that made standing still an act of discipline. The
-facility wasn't rundown. It was nondescript. A gray box just outside the
-Beltway designed to be forgotten.
+facility was nondescript, a gray box just outside the Beltway designed to be
+forgotten.
 
 Inside the observation room, the air smelled of antiseptic and floor wax. Two
 men in white coats stood behind a bank of monitors. They didn't offer
@@ -94,7 +94,7 @@ binary. Launch or don't launch. A coin flip. They could nudge the coin."
 Todd dropped his hands. His eyes were wet. "Now? The threat isn't a single
 decision. It is the system itself."
 
-Todd looked at his hands. "Three billion in 1965. Seven billion today. All of
+Todd looked at his hands. "Three billion in 1965. Eight billion today. All of
 them hungry. All of them burning energy to prove they exist."
 
 He looked up, his eyes suddenly clear. "It is thermodynamics, Mike. You call it

@@ -112,10 +112,10 @@ small.
 
 "I'm a normal guy. I have a wife and kids. A good life. I'm not an alien. I
 don't even like science fiction! And yet, when officials from the government
-pulled me over and asked me to meet the President...I...I don't know, I just
+pulled me over and asked me to meet the president...I...I don't know, I just
 felt it was the right thing to do. Even talking right now, it's...cloudy. I'm
-saying things, but I'm not sure why or even if I even believe them myself. It's
-all very confusing. I'm very tired...All I can say right now is that things are
+saying things, but I'm not sure why or if I even believe them myself. It's all
+very confusing. I'm very tired...All I can say right now is that things are
 unclear. I'm as surprised as you are that we are sitting here having this
 conversation. As to the 'why' question, I don't think I can address that right
 now. What I can tell you is that I believe these beings have come here for the
@@ -160,7 +160,7 @@ After several moments, two men swept silently into the room, collecting the
 coffee cup Todd had drunk from with gloved hands. They left, closing the door
 behind them.
 
-"Thank you, Lt. Grant, for helping to restart the conversation." The president
+"Thank you, Lt. Grant, for helping to restart the conversation," the president
 said as he slowly leaned back into his chair.
 
 "I'm sorry for my outburst, Mr. President."
@@ -172,7 +172,7 @@ the general glared, not everyone shared the president's feelings.
 Straightening himself in his seat, the president turned to face General Arnold.
 "Well, General, our initial intelligence attempt did not go so well..."
 
-"Mr. President," the general nodded to Michael and Dr. Markham, "perhaps we
+"Mr. President." The general nodded to Michael and Dr. Markham, "perhaps we
 should have this conversation privately?"
 
 "No, Arnold, I told you before, I want Lt. Grant and Dr. Markham involved. I'm
@@ -208,7 +208,7 @@ spent a lifetime preparing for.
 
 "Good question, yes it is. Regardless of what people think, there was no UFO
 crash in Roswell or anything like that. We don't have a bunch of alien corpses
-sitting in a government freezer somewhere," the President said with a wry
+sitting in a government freezer somewhere," the president said with a wry
 smile.
 
 Markham didn't smile back. "Did the message include anything else that would
@@ -230,7 +230,7 @@ convoy and the jet. His coffee cup will be collected for DNA analysis. We also
 captured some biometric information from him that is being looked at.
 Historical information is being gathered from his whole family tree."
 
-"Mr. President," Michael started, "I'm somewhat surprised in the response to
+"Mr. President," Michael started, "I'm somewhat surprised by the response to
 the communication. No disrespect, sir, but isn't there a risk having a possible
 alien being transported across the country, and meeting with you in person,
 specifically..."

@@ -1,6 +1,6 @@
 # CHAPTER 39: Ayin
 
-Edith Ryan became flesh. Around her, the near infinite fractal net of hells she
+Edith Ryan became flesh. Around her, the near-infinite fractal net of hells she
 was experiencing. They would be added, burdening her bones, but she would not
 break.
 

@@ -33,7 +33,7 @@ in his lower back. "And you are here for DARPA?"
 Edith paused. She looked at him, really looked at him, for the first time. "I
 do believe in God. I am Catholic."
 
-Michael blinked. "Catholic? After the way you dismantled that Pastor?"
+Michael blinked. "Catholic? After the way you dismantled that pastor?"
 
 "Yes. Why does that surprise you?"
 
@@ -57,12 +57,12 @@ entered, trailing Jennifer Smith and Dr. Richard Markham like a storm front.
 
 Michael stood at attention.
 
-"Sit," the General barked. He did not look at them. He stared at the wood grain
+"Sit," the general barked. He did not look at them. He stared at the wood grain
 of the table as if it had personally offended him.
 
 Michael sat. He caught Jennifer's eye. She looked pale. Not tired. *Haunted*.
 
-"We are breaking into tactical teams," the General said to the table. "Ms.
+"We are breaking into tactical teams," the general said to the table. "Ms.
 Smith was the initial contact. Lieutenant Grant accompanied. We have captured
 audio and biometric data from the encounter."
 
@@ -79,7 +79,7 @@ Edith leaned forward. She narrowed her eyes. "That's it? You had the most
 important intelligence asset in human history in a containment vehicle for
 three hours. And all you have for me is his resting heart rate?"
 
-Jennifer hesitated. She glanced at the General, then back to her screen. "The
+Jennifer hesitated. She glanced at the general, then back to her screen. "The
 subject slept for most of the duration, Doctor. The data is consistent with a
 normal human male."
 
@@ -93,13 +93,13 @@ systems were... inactive during transport."
 blood in the water. "We just spent an hour in the Situation Room with the
 subject. Are you telling me you didn't have the sensors running *there*?"
 
-Jennifer looked at the General. She was asking for permission.
+Jennifer looked at the general. She was asking for permission.
 
-The General sighed. He rubbed his temples. "Show them, Smith. If we are going
+The general sighed. He rubbed his temples. "Show them, Smith. If we are going
 to use the eggheads, we might as well give them the eggs."
 
 Jennifer typed a command. "This data was recorded forty minutes ago," she said
-softly. "During the meeting with the President."
+softly. "During the meeting with the president."
 
 The wall monitor flared to life.
 
@@ -138,7 +138,7 @@ string, layering filters over the raw feed.
 She reached for the terminal.
 
 Jennifer didn't look up. Her left hand shot out and intercepted Edith's wrist
-inches from the glass. It wasn't a gentle block. It was a kinetic stop.
+in a white-knuckled grip, inches from the glass.
 
 "Sit down," Jennifer said. She didn't raise her voice. "You don't know the
 syntax. You will only corrupt the cache."
@@ -195,16 +195,16 @@ numbers."
 *Thirteen.*
 
 "How high does it go?" Michael asked. He felt a phantom heat on his skin. He
-had been in that room. He had been swimming in that signal. But it wasn't just
-the alien broadcast that rattled him. It was the silence of his superiors.
-Jennifer knew. The General knew. While Michael had sat there, thinking he was
-part of the team, the walls had been stripping him bare. They had recorded
-every spike of fear in his own mind, and he hadn't even felt the prick.
+had been in that room. He had been swimming in that signal. Worse than the
+broadcast was the silence of his superiors. Jennifer knew. The general knew.
+While Michael had sat there, thinking he was part of the team, the walls had
+been stripping him bare. They had recorded every spike of fear in his own mind,
+and he hadn't even felt the prick.
 
 "Just watch," Richard said.
 
-The numbers climbed. The rhythm was relentless. It was not biological. It was
-the cold, hard ticking of a machine.
+The numbers climbed in a relentless rhythm, the cold, hard ticking of a
+machine.
 
 *Seventeen.*
 
@@ -217,7 +217,7 @@ under the skin of the world.
 
 *Twenty-nine.*
 
-The General stared at the screen. His jaw was set so hard a muscle jumped in
+The general stared at the screen. His jaw was set so hard a muscle jumped in
 his cheek. He didn't say a word.
 
 The count accelerated. The red spikes merged into a wall of violence.
@@ -231,8 +231,8 @@ The cycle reset.
 *Two.*
 
 "The sequence terminates at one hundred thirty-seven. The fine-structure
-constant. It is the signature of the universe. That isn't a thought, General.
-That is a broadcast signal hardcoded into his grey matter."
+constant. It is the signature of the universe. That isn't a thought, general.
+That is a broadcast signal hardcoded into his grey matter," Edith said.
 
 "Is it a loop?" Richard asked. He was sweating now. "Jennifer. Overlay the next
 cycle. See if it evolves."
@@ -255,7 +255,7 @@ repeats."
 radio. And someone is broadcasting a high-frequency signal right into the Oval
 Office."
 
-The General didn't speak. He just scrubbed a hand down his face. The gesture
+The general didn't speak. He just scrubbed a hand down his face. The gesture
 was slow, heavy, and steady.
 
 "A receiver needs a transmitter," Richard said. He turned to Jennifer. "Did the
@@ -274,14 +274,14 @@ the pulses. Right?"
 density between those prime spikes is staggering. It looks like compressed
 code. We would need months to unpack a single second of this data."
 
-She turned to the General. Her eyes were hard. "We need processing power. Real
+She turned to the general. Her eyes were hard. "We need processing power. Real
 power."
 
-"Use the Cray at Oak Ridge," the General said dismissively.
+"Use the Cray at Oak Ridge," the general said dismissively.
 
 "Not enough," Edith said. "The Cray is a calculator. You don't use a calculator
-to read a book. This data isn't just math. It is a language. It is the most
-complex text ever written, and the author isn't human."
+to read a book. This data is a language, and language implies a thinker. It is
+the most complex text ever written, and the author isn't human."
 
 She took a breath.
 
@@ -291,21 +291,21 @@ Michael frowned. "Who is Adam?"
 
 Jennifer looked confused. She glanced at Richard, who just shrugged.
 
-The General froze. He looked at Edith slowly. The fatigue on his face was
+The general froze. He looked at Edith slowly. The fatigue on his face was
 replaced by something darker. "What did you say?"
 
 "You heard me," Edith said. "ADAM was built for this. My father spent his life
 building it for exactly this scenario."
 
 "Your father died of a stress-induced heart attack because of that machine,"
-the General said. His voice was low. Dangerous. "He worked himself into an
+the general said. His voice was low. Dangerous. "He worked himself into an
 early grave chasing ghosts."
 
 "Then let it be worth something!" Edith pleaded. "He died building the only
 tool that can understand what is happening in that room. If we don't use it, he
 died for nothing."
 
-"He died because the project was a failure," the General snapped. "Dr. Brown
+"He died because the project was a failure," the general snapped. "Dr. Brown
 made a mess of it. It is a graveyard, Doctor. A broken machine."
 
 "It is not broken. It is sleeping," Edith pressed. "Dr. Brown knows the
@@ -315,11 +315,11 @@ Please."
 
 "I said no."
 
-The General stood up. He grabbed his phone. His hands shook so bad he almost
+The general stood up. He grabbed his phone. His hands shook so badly he almost
 dropped it. "ADAM stays dark. We will find another way."
 
 He looked at the screen one last time. He looked at the math marching through
-the mind of the man who had sat in the President's chair.
+the mind of the man who had sat in the president's chair.
 
 "I need to leave," he said distractedly.
 

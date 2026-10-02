@@ -1,4 +1,4 @@
-# CHAPTER 40: Théodicé
+# CHAPTER 40: Theodicy
 
 The octopus turns toward you.
 

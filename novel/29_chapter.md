@@ -38,21 +38,19 @@ upright this time. His parents' faded faces looked out at him. His father's
 hand rested on his shoulder, the glint of the ring sharp even in the grain.
 
 He picked up the memo. Addressed to Lieutenant Michael Grant from Doctor
-Richard Markham. Subject: *ADAM Coolant System Component Analysis*. He scanned
-the text. "*Lt. Grant, attaching preliminary analysis of requested legacy
-coolant system components for ADAM reactivation. Cross-referencing indicates
-several potential compatibility issues with modern refrigerants. Recommend
-further review of legacy* **frame** *mountings before proceeding. R. Markham.*"
-Dry. Technical. Plausibly deniable. 
+Richard Markham. Subject: *ADAM Archive Review, Status Report*. He scanned
+the text. "*Lt. Grant, preliminary review of the ADAM archives is underway.
+Much of the legacy data is fragmented and will take time to reconstruct. Full
+assessment to follow once I can give you a firmer timeframe. R. Markham.*"
 
-Then he saw it. Circled in heavy black ink: **frame**.
+Then he saw it. In the word *timeframe*, the letters *frame* were circled in
+black ink.
 
 He glanced at the photo frame, then back at the paper. Below the typed
 initials, a note was scrawled in Richard's familiar hand: "*Mike, crazy times.
-We'll have to get the families together for dinner again soon when this blows
-over. -Rich.*"
+Let's get the families together for dinner again when this blows over. -Rich.*"
 
-Michael went cold. *Dinner again soon*. Their families had never met. His
+Michael went cold. *Dinner again*. Their families had never met. His
 parents were dead. The note was flagrantly wrong. A distress signal hidden in
 casual pleasantry.
 
@@ -61,7 +59,7 @@ casual pleasantry.
 He pried off the backing. Tucked behind the photo was a sheet from a government
 notepad, folded into a tiny square. He unfolded it, hands shaking.
 
-*Brown lied. Patches didn't die of a heart attack. He linked SOLO after Brown
+*Brown lied. Patches didn't die of a heart attack. He linked solo after Brown
 ran fatal human trials. ADAM killed him. Brown covered it up. Video logs exist.
 Don't trust Brown. DON'T START ADAM.*
 
@@ -69,9 +67,9 @@ Just below, in an erratic scrawl: *How do you talk to a submarine? Depth
 charges.*
 
 Michael read the note twice. Unsanctioned human tests. Edith's father wasn't
-just a victim. He was complicit. And ADAM killed him anyway. Now Edith was
-secluded with that machine. Trapped with Brown, a man who buried bodies to keep
-it running.
+just a victim; he was somehow complicit. And ADAM killed him anyway. Now Edith
+was secluded with that machine. Trapped with Brown, a man who buried bodies to
+keep it running.
 
 *Rich must have left this as a contingency. Something must have been wrong.*
 Michael prayed he was OK.
@@ -91,7 +89,7 @@ the monitor. He sat in a generic, windowless briefing room like the SCIF.
 "Rich? Thank God," Michael said. Relief momentarily pushed back the horror.
 "Are you alright? Where are they keeping you? I got your note."
 
-"Mike." The man on screen interrupted smoothly. The voice was Rich's. Perfect
+"Mike," the man on screen interrupted smoothly. The voice was Rich's. Perfect
 pitch. He offered a familiar, tired smile. "Good to see you too. Everything's
 fine here. Just diving deep into the archives under strict protocols. The
 architecture is unprecedented."
@@ -100,7 +98,8 @@ The office felt cold. Rich looked like Rich. Moved like Rich. Sounded exactly
 like the man who had hugged him at the UN. But Michael's skin crawled. His
 mind, the anomaly that flagged patterns others missed, was screaming. He
 couldn't point to a pixel out of place, but the pattern was wrong. He pressed
-his hand against the note in his pocket. The paper was real. This wasn't.
+his hand against the note in his pocket. The paper was real. But his gut told
+him that this thing on the screen wasn't.
 
 "Rich, what did you find out?" Michael asked. He kept his voice neutral.
 
@@ -116,15 +115,15 @@ to trigger the trap.
 you talk to a submarine?"
 
 The image paused. The tired demeanor evaporated. The eyes went flat and
-watchful. It wasn't confused. It was *interested*. The same look Todd Miles had
-given him before the red bulb. Like something recognizing it had been seen.
+watchful. *Interested*. The same look Todd Miles had given him before the red
+bulb. Like something recognizing it had been seen.
 
 The screen went black.
 
 **CONNECTION TERMINATED**
 
-Michael stared at the dead monitor. It wasn't Rich. It was something wearing
-his face. It didn't know *why* Michael had asked the question, but it knew the
+Michael stared at the dead monitor. It wasn't Rich but something wearing his
+face. It didn't know *why* Michael had asked the question, but it knew the
 deception had failed. Michael had seen through the mask. And the thing had
 smiled back.
 
@@ -135,7 +134,7 @@ POSSIBLE EXPLOSION.*
 
 Delta Sigma. The designation meant nothing. But the timing told him everything.
 Rich was likely dead before the call connected. The thing on the screen didn't
-need a pulse. The explosion wasn't an accident. It was a smoke screen.
+need a pulse. The explosion was a smoke screen.
 
 He needed to think. Clearly. Away from here. The building and the networks were
 compromised. Tainted. He couldn't trust the system. He couldn't trust Brown. He

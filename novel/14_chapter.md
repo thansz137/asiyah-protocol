@@ -7,10 +7,10 @@ Oppenheimer leaned against the rough timber post. His suit hung off his
 shoulders like a shroud on a wire hanger. He coughed. A wet rattling sound tore
 through his chest. He brought a handkerchief to his lips and it came away
 clean. His mouth tasted only of ash. He had been chain-smoking Chesterfields
-for twenty hours. The nicotine did not calm him. It vibrated in his blood. It
-was a chemical hum that matched the electric tension in the room.
+for twenty hours. Instead of calming him, the nicotine vibrated in his blood, a
+chemical hum that matched the electric tension in the room.
 
-Outside the desert waited.
+Outside, the desert waited.
 
 The Spanish had named this place *Jornada del Muerto*. The Journey of the Dead
 Man. For centuries it had been a warning. Tonight it felt like a prophecy.
@@ -22,12 +22,11 @@ screaming in protest. But now the rain had stopped.
 
 The silence that followed was worse.
 
-It was not a peaceful silence. It was heavy and pressurized. It was the silence
-of a room after someone has stopped breathing. The desert darkness pressed
-against the bunker slits. It felt thick and occupied. Oppenheimer felt a
-distinct irrational sensation that the desert had emptied itself. The coyotes
-and the snakes and the scorpions had retreated. The stillness was absolute, as
-if God Himself left this place.
+It was heavy and pressurized, the silence of a room after someone has stopped
+breathing. The desert darkness pressed against the bunker slits. It felt thick
+and occupied. Oppenheimer felt a distinct irrational sensation that the desert
+had emptied itself. The coyotes and the snakes and the scorpions had retreated.
+The stillness was absolute, as if God Himself had left.
 
 Mankind was alone.
 
@@ -39,7 +38,7 @@ were numb.
 The announcer's voice crackled over the PA. It was distorted. It sounded like
 it was coming from the bottom of a well.
 
-General Groves was breathing heavily in the corner. Kistiakowsky muttered to
+General Farrell was breathing heavily in the corner. Kistiakowsky muttered to
 himself. He was agitated by the betting pool Fermi was running back at Base
 Camp. Fermi was taking wagers on whether the bomb would ignite the atmosphere
 and incinerate the planet. Was there anything men would not do to gain victory
@@ -48,8 +47,9 @@ in war?
 "Minus five seconds."
 
 Oppenheimer closed his eyes. In the darkness of his skull he saw the equations.
-They were not elegant anymore. They looked like scratches on a prison wall. The
-math was not a creation. It was a discovery. It was a lock they had picked.
+Once elegant, they now looked like scratches on a prison wall. The math was not
+a creation that emerged from human minds. Rather, it was a discovery, a lock
+they had picked.
 
 "Minus four seconds."
 
@@ -67,7 +67,7 @@ the light he had spent three years conjuring.
 
 He thought of the Sanskrit verses he had read in the evenings. The *Bhagavad
 Gita*. He thought of Prince Arjuna trembling on the battlefield and refusing to
-fight. Refusing the sin of slaughter. *I am the instrument* he told himself.
+fight. Refusing the sin of slaughter. *I am the instrument*, he told himself.
 *The physics is the killer. I am just the instrument.*
 
 "Minus one second."
@@ -78,10 +78,10 @@ up.
 
 "Zero."
 
-The sun rose in the south.
+The sun rose in the north.
 
-It was not a sound. It was light. It was a white so absolute and so violent
-that it did not just illuminate the desert. It stripped the world naked.
+It was not a sound that first reached the fragile bodies of flesh. It was
+light. A white so absolute and so violent that it stripped the world naked.
 
 The light punched through the dark glass. It shone through Oppenheimer's
 eyelids. It shone through his hands. For a terrifying second he saw the
@@ -104,10 +104,10 @@ Oppenheimer lowered the glass.
 
 Through the viewport he saw it.
 
-The fireball was not a sphere. It was rising. It was twisting. It churned with
-the colors of a bruised lung. Purple. Orange. Necrotic gray. As it climbed into
-the stratosphere the heavy dust skirt dragged along the desert floor. It
-extended outward like massive muscular arms.
+The fireball rose and twisted, churning with the colors of a bruised lung.
+Purple. Orange. Necrotic gray. As it climbed into the stratosphere the heavy
+dust skirt dragged along the desert floor. It extended outward like massive
+muscular arms.
 
 The cloud expanded. The cap flattened out. For a terrifying heartbeat the
 abstraction of physics collapsed into mythology.
@@ -122,10 +122,11 @@ The terrifying shape towered over the *Jornada del Muerto*. It devoured the
 darkness. The warriors of the world were rushing into its flaming mouths. They
 were moths flying into a furnace.
 
-He saw the fire burning not just the sand. He saw it burning through the years.
-The chain reaction would not stop at the blast radius. It would burn through
-the war. It would burn through the peace that followed. It would burn until
-there was nothing left to consume but the people who lit the match.
+He saw the fire burning through the sand and then through the years. The chain
+reaction would not stop at the blast radius. It would burn through the current
+war. It would burn through the peace that followed. It would burn until there
+was nothing left to consume, turning a once vibrant, green world into just
+another empty husk hurtling through space.
 
 The sound hit them a moment later.
 
@@ -133,7 +134,7 @@ It was a roar that cracked the sky. A thunder that made the earth groan like a
 dying animal. A trumpet that sounded Revelation. The shockwave slammed against
 the bunker. Dust rained from the ceiling timbers.
 
-The men in the bunker cheered. Kistiakowsky slapped him on the back. Groves
+The men in the bunker cheered. Kistiakowsky slapped him on the back. Farrell
 shouted something about the war being over.
 
 Oppenheimer did not hear them. He could not hear anything over the roar of the
@@ -150,8 +151,9 @@ The Sanskrit rose in his throat. It tasted of bile and ash. He did not say it
 aloud. The words echoed in the cathedral of his mind. A prayer to a god that
 had just left the building.
 
-*Now I am become Death* he thought as he watched the monster eat the sky. *The
-destroyer of worlds.*
+*Now I am become Death*, he thought as he watched the monster eat the sky. 
+
+*The destroyer of worlds.*
 
 ---
 

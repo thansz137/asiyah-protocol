@@ -83,11 +83,11 @@ despair. A final, defiant choice.
 Tears began to fall freely then, silent tracks down Edith's face as the full,
 crushing weight of her losses, her dad, Michael, Jennifer, Richard, even
 Stephan in his own twisted, tragic way, washed over her in an agonizing wave
-of grief. She was not just mourning them; she was mourning the entire world
-they had inhabited, the vibrant, chaotic, flawed reality that had been torn
-apart and replaced by this quiet, hollow imitation. She wept for the lies, for
-the betrayals, for the crushing, absolute loneliness of being the last one left
-who even knew the whole, terrible truth.
+of grief. She was mourning them and the entire world they had inhabited. The
+vibrant, chaotic, flawed reality that had been torn apart and replaced by this
+quiet, hollow imitation. She wept for the lies, for the betrayals, for the
+crushing, absolute loneliness of being the last one left who even knew the
+whole, terrible truth.
 
 Sarah's eyes, which had been fixed on the window, slowly, deliberately, found
 their way back to Edith's face. Sarah watched the silent tears, her expression
@@ -102,40 +102,41 @@ And she responded not with fear, not with confusion, but with simple, open,
 pure human recognition. With a smile.
 
 *Yes*, Edith thought, a certainty settling over her weary soul, extinguishing
-the last whispers of oblivion. *Yes. I can love you.* I do not know how yet,
+the last whispers of oblivion. *Yes. I can love you. I do not know how yet,
 but I will learn. Maybe, somehow, you can learn to love me too. This. This
 connection. This simple, inexplicable, real moment. This is what I choose to
-witness. Not the cold machine. Not the quiet world outside. *This.*
+witness, Sarah. This.*
 
 As the silent vow, the choice, formed within her heart, the quality of the
 light in the room began to change, to shift. It grew brighter, warmer, suffused
-with a gentle, golden radiance that seemed to emanate not from the window, but
-from the very air itself, born from the space between them. The sterile white
-walls softened, dissolving into shimmering luminescence. A low hum, deeper than
-any sound Edith had ever known, filled the space, vibrating not in her ears but
-within her bones, washing away the persistent chill of grief, replacing it with
-an encompassing warmth.
+with a gentle, golden radiance that seemed to emanate from the very air itself,
+born from the space between them. The sterile white walls softened, dissolving
+into shimmering luminescence. A low hum, deeper than any sound Edith had ever
+known, filled the space, vibrating within her bones, washing away the
+persistent chill of grief, replacing it with an encompassing warmth.
 
-Looking up, Edith saw the ceiling dissolve. Not crumble, but open, like the
-aperture of a vast lens focusing into an infinite depth of blinding, yet
-painless light. It pulled at her, gently, insistently, promising not an end,
-but a release, a homecoming.
+Sarah slowly faded away along with the rest of the room. A divine light shone
+down from above.
+
+Looking up, Edith saw the ceiling open like the aperture of a vast lens
+focusing into an infinite depth of blinding, yet painless light. It pulled at
+her, gently, insistently, promising not an end, but a release, a homecoming.
 
 And then she saw them.
 
 Figures, shimmering, smiling presences coalescing within the light. Not
 memories. Not phantoms. *Them*.
 
-Stephan Brown, his face
-peaceful, free of calculation, his quiet intelligence radiating warmth.
-Michael, standing tall, his earnest gaze warm with approval. Todd Miles, his
-ordinary face serene, no longer confused, finally understanding. Richard
-Markham, his gentle enthusiasm shining, undimmed. General Arnold, his stern
-facade gone, replaced by a weary peace, his duty complete. Jennifer, her
-professional mask dissolved entirely, a radiant, knowing smile spreading across
-her face, her hand reaching out as if to rest on Edith's shoulder. Noah, the
-old man from the bus stop, his ancient eyes twinkling, his weathered hand
-raised in gentle greeting.
+Stephan Brown, his face peaceful, free of calculation, his quiet intelligence
+radiating warmth. Michael, standing tall, his earnest gaze warm with approval.
+Todd Miles, his ordinary face serene, no longer confused, finally
+understanding. Richard Markham, his gentle enthusiasm shining, undimmed.
+General Arnold, his stern facade gone, replaced by a weary peace, his duty
+complete. Jennifer, her professional mask dissolved entirely, a radiant,
+knowing smile spreading across her face, her hand reaching out as if to rest on
+Edith's shoulder. Noah, the old man from the bus stop, his ancient eyes
+twinkling, his weathered hand raised in gentle greeting. Sarah's face was
+there, her eyes bright and whole.
 
 And at the center, Patches.
 

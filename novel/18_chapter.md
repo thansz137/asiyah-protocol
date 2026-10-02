@@ -12,7 +12,7 @@ disaster.
 "Michael?" Jennifer asked.
 
 Michael dropped into his chair, the leather creaking in the silence. "The
-President's daughter is responsive. She's going to make it."
+president's daughter is responsive. She's going to make it."
 
 Shoulders dropped. A collective exhale around the table.
 
@@ -22,8 +22,8 @@ Shoulders dropped. A collective exhale around the table.
 the UN tomorrow. They're going public. Full disclosure of contact, introduction
 of the Envoys, everything."
 
-"Wow." Jennifer looked at the wall monitor. "Telescope repositioning yesterday.
-Emergency summit tomorrow. That is a hell of a timeline."
+"Wow." Jennifer looked at the wall monitor. "Telescope repositionings a few
+days ago, an emergency summit tomorrow. That is a hell of a timeline."
 
 "It's a race," Michael said. "Political machinery moving in the dark. But you
 can't hide a summit this size. It leaks. We're on a countdown."
@@ -37,9 +37,9 @@ replaced by sharp curiosity. "Plural."
 
 "Yes."
 
-"How did the President learn of them?"
+"How did the president learn of them?"
 
-Michael went still. He couldn't tell them the truth. The President acting on
+Michael went still. He couldn't tell them the truth. The president acting on
 dream-logic was not something you told a scientist you were trying to recruit.
 
 "I can't answer that, Edith."

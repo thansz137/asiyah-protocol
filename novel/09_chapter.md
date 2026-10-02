@@ -8,7 +8,7 @@ seated. Michael recognized others from cable news and Pentagon briefings, but
 scattered among them were unfamiliar faces whose roles remained a mystery. Only
 two seats remained empty, anchoring opposite ends of the table.
 
-The Marine sentry announced the President. The room rose as one. Todd trailed
+The Marine sentry announced the president. The room rose as one. Todd trailed
 in the Commander-in-Chief's wake, escorted by an agent to the far chair.
 
 As the doors closed, the president looked out across the group. "Thank you,
@@ -26,12 +26,12 @@ navigate a time-sensitive crisis." He scanned the room at a measured pace. "If
 you are unwilling to accept the responsibility of absolute secrecy, leave now."
 
 "What you are about to hear will be difficult to accept. I ask that everyone
-listens calmly and objectively to what I have to say."
+listen calmly and objectively to what I have to say."
 
 Michael reached for the glass of water in front of him. It was clear that not
 everyone in the room knew they were sitting with a possible alien.
 
-"Earlier today, we received a message from what we believe to be an alien
+"Several days ago, we received a message from what we believe to be an alien
 intelligence. I can't go into the exact details of how the communication
 occurred, but it did direct us to what I can best call their representative,
 Mr. Todd Miles." He gestured across the table to where Todd sat. All heads in

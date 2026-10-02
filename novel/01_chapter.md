@@ -112,15 +112,15 @@ It's better for you to get everything on the plane. This is a fluid situation.
 You are to be my eyes and ears on the ground. Your role will be strictly
 observational. Do you understand?" 
 
-"Yes, sir." Michael responded.
+"Yes, sir," Michael responded.
 
 "Good. I'll need your cellphone for now."
 
 Michael fished a hand down the inside of his jacket. He produced a cell phone
-and handed it to the General.
+and handed it to the general.
 
 The escort had reached the highway, minutes from the airport. Michael could see
-that the highway had been cleared from civilian traffic.
+that the highway had been cleared of civilian traffic.
 
 The general pocketed the phone, studying Michael like he was reading a report.
 "Let's be clear, Lieutenant. I didn't pick you."
@@ -146,7 +146,7 @@ briefing on biomimetic processing, and you went off on a tangent about
 their research, something I thought might be applicable in the future. The far
 future."
 
-"Doesn't matter." Arnold interrupted, "The HAC's threat model flagged your
+"Doesn't matter," Arnold interrupted. "The HAC's threat model flagged your
 analysis. It labeled you a 'cognitive outlier.'"
 
 The general leaned in, his eyes locking with Michael's. "You've been on their

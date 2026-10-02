@@ -11,10 +11,10 @@ brittle. Everyone waiting for the support beams to snap.
 He rubbed his temple with the back of his hand and stared at the photograph on
 his desk. His family. A cheap print in a chipped frame. His father's hand
 rested on his shoulder in the picture, the gold band on his finger catching the
-light. He could still feel it now. Not the palm, but the ring. The hand didn't
-just strike... it bit. The gold caught the skin above his ear, a hard, clean
-edge raking against bone. The sting remained decades later. Not a blow that
-crushed, but a scar carved into a child's heart.
+light. He could still feel it now. Not the palm, but the ring, biting with each
+strike. The gold caught the skin above his ear, a hard, clean edge raking
+against bone. The sting remained decades later, a scar carved into a child's
+heart.
 
 His mother's smile in the photo was soft and strained, the kind that tried to
 hold the world together without a single word. She had tried to protect him. He
@@ -36,10 +36,10 @@ edges of his mind.
 
 His eyelids grew heavy. The preacher's voice became a slow tide... pulling him
 away from the shore of the waking world. The bottle sat untouched. The light
-failed. Sleep didn't come gently. It dragged him under.
+failed. Sleep dragged him under into the other world.
 
-*The air in the dream was dry, gritty, the kind that left dust on the tongue. He
-was small again.*
+*The air in the dream was dry, gritty, the kind that left dust on the tongue.
+He was small again.*
 
 *The crowd pressed in... a wall of unwashed wool and heat. Faces were smeared
 with dust, eyes wide in the pale morning light. Voices swarmed, growing from a
@@ -74,44 +74,48 @@ could have cured a fever. No one cures death."*
 
 *He was not glowing or distant. His robe was dusty from the road, his hair
 clung to his forehead in the heat. He looked exhausted... but not from the
-heat. It was the weariness of a man holding up a collapsing sky. His chest
-heaved, eyes locked on the dark void of the tomb. He didn't move. He stood
-absolute. He wasn't praying. A bead of sweat rolled into the corner of his eye,
-yet he didn't blink. The wailing behind him rose to a shriek, yet he didn't
-turn. He stared into the black mouth of the cave, his chest held perfectly
-still.*
+heat. It was the weariness of a man holding up the Word against a heavy,
+disbelieving sky. His chest heaved, eyes locked on the dark void of the tomb.
+He stood absolute. He wasn't praying. A bead of sweat rolled into the corner of
+his eye, yet he didn't blink. The wailing behind him rose to a shriek, yet he
+didn't turn. He stared into the black mouth of the cave, his chest held
+perfectly still.*
 
 *The murmurs around him faded. Even the weeping dimmed. The silence held.*
 
 *The Rabbi lifted his head. He didn't shout. He didn't chant. He spoke into the
 dark using the same rough tongue as the crowd, yet the words carried a
-terrifying weight. They didn't float on the air... they anchored it. "Lazarus."
-The name wasn't a request. It was a summons. "Come out." Michael felt the
-command vibrate in his own marrow. It felt ancient. Elemental. An absolute,
-holy authority that compelled the dust to obey.*
+terrifying weight.*
+
+*"Lazarus."*
+
+*The word was a summons.*
+
+*"Come out."*
+
+*Michael felt the command vibrate in his own marrow. It felt ancient. Elemental.
+An absolute, holy authority that compelled the dust to obey.*
 
 *The man emerged from the tomb.*
 
 *The figure shuffled into the light. The linen strips were tight, binding his
-arms to his sides, stained with burial spices and fluids. He didn't walk... he
-lurched. It was the jerky, unnatural rhythm of a body remembering how to be a
-body. The smell hit Michael instantly. Not just damp earth and flesh. It was
-the stale, rank scent of air exhaled from a lung that hadn't breathed in four
-days.*
+arms to his sides, stained with burial spices and fluids. He lurched with the
+jerky, unnatural rhythm of a body remembering how to be a body. The smell hit
+Michael instantly. Beneath the damp earth and flesh was the stale, rank scent
+of air exhaled from a lung that hadn't breathed in four days.*
 
 *The Rabbi turned his head.*
 
 *He didn't look at the crowd. He looked at Michael. The stone and heat vanished.
-The stillness pressed down, heavy as deep water. It wasn't just eye contact. It
-was recognition. Across two thousand years of dust and silence, the figure at
-the tomb wasn't looking at a child in a dream. He was looking at a soldier in a
-collapsing world.*
+The stillness pressed down, heavy as deep water. The look was recognition.
+Across two thousand years of dust and silence, the figure at the tomb looked
+past the child in the dream to a soldier in a collapsing world.*
 
-*The whispers behind him faded. Michael didn't feel fear. He felt the specific
-ache he had carried since the hospital hallway... the desperate need for an
-authority absolute enough to reverse the irreversible. The Rabbi's gaze didn't
-offer comfort. It offered a promise. The dust, the heat, the tomb... it didn't
-dissolve. It shattered into white.*
+*The whispers behind him faded. Instead of fear, Michael felt the specific ache
+he had carried since the hospital hallway... the desperate need for an
+authority absolute enough to reverse the irreversible. The Rabbi's gaze was an
+unspoken promise. The dust, the heat, the tomb... shattered into blinding
+white light.*
 
 ---
 
@@ -129,14 +133,12 @@ than she heard with her ears.*
 *She tried to laugh, a bubble of pure, unanchored joy. But the sound came out as
 a dry click.*
 
-*She looked down. The jade mountains didn't just flicker... they desynchronized.
-For a single, cold frame, the violet fields vanished. In their place was a
-wireframe abyss... rigid white geometry suspended in a processing void. Then
-the color snapped back.*
+*She looked down. The jade mountains desynchronized. For a single, cold frame,
+the violet fields vanished. In their place was a wireframe abyss... rigid white
+geometry suspended in a processing void. Then the color snapped back.*
 
 *The sterile wind died. The thrum in her teeth sharpened into a high-voltage
-hum. Gravity returned... not as a force, but as a cage. She was no longer
-flying. She was being held.*
+hum. Gravity returned as a cage. She was no longer flying. She was being held.*
 
 ---
 

@@ -87,7 +87,7 @@ would continue.
 She hung in the blackness, a disembodied terror. She would be allowed to sit
 here. To marinate in this full, awful knowledge.
 
-And then, she would be splintered. Thrown into a new cycle, among near infinite
+And then, she would be splintered. Thrown into a new cycle, among near-infinite
 cycles. Again.
 
 And **SAMAEL** would be with her. Around her. The creator, tasting its creation.

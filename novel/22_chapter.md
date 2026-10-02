@@ -224,7 +224,7 @@ The nurse covered Alma's eyes with her palm.
 While the team went about their grim work, fragments of Alma scattered like
 smoke ripped from a snuffed flame. They whirled in a dark wind, colliding
 without sound or sequence. A thought brushed against a memory and was gone
-again, leaving only imprint of its shape. There was no room, no sky, no
+again, leaving only the imprint of its shape. There was no room, no sky, no
 direction, only a vastness that closed in on itself, an emptiness that somehow
 had edges.
 

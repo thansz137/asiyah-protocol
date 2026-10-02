@@ -62,7 +62,7 @@ in his chest the way scripture once did. He began to listen like Abraham once
 listened. Without understanding, but with faith.
 
 Tonight, the static broke for just a moment. In that stillness, he felt it
-again. The weight of command. It wasn't a request. It was a call.
+again. The weight of command.
 
 He rose, put on his blue baseball cap, and began to pack. A duffel. Some food.
 Water. A Bible. The rifle. When the sun rose, he would leave. God called. He

@@ -13,7 +13,7 @@ Federation declaring a "temporary communications blackout" for all civilian
 networks. French fighters scrambling over the English Channel in response to an
 unresponsive cargo plane.
 
-The world wasn't screaming. It was holding its breath.
+The world was holding its breath.
 
 "The cyber attacks are the worst part," Jennifer said, rubbing her eyes. Her
 voice was raw. "It's not one group. It's everyone. Financial markets are in
@@ -31,10 +31,10 @@ their families. The panic is the problem."
 "The panic is a symptom," Edith countered, her voice flat. "The *problem* is
 that we are a Type 0 civilization trying to negotiate with what is, at minimum,
 a Type II. We are ants bargaining with a boot. The ultimatum, 'change or be
-removed,' wasn't a threat. It was a diagnosis."
+removed,' wasn't a threat but the communication of a simple fact."
 
 Rich Markham, who had been pale and silent since New York, finally spoke. "A
-diagnosis? They murdered eleven people on a live feed, Edith. They threatened
+simple fact? They murdered eleven people on a live feed, Edith. They threatened
 to exterminate us."
 
 "Exactly," Edith said, spinning in her chair to face them. "It's a problem of
@@ -66,7 +66,7 @@ civilian infrastructure is degrading. We believe the cyber attacks are
 opportunistic, not coordinated by the... by the 'Friends.'"
 
 "They're walling themselves off," Arnold growled, gesturing to the screen.
-"Every nation for itself. The President is trying to hold the G7 together, but
+"Every nation for itself. The president is trying to hold the G7 together, but
 it's a fool's errand. What do we have?"
 
 Michael paused. He looked at Edith.
@@ -100,7 +100,7 @@ is closed."
 are facing *extinction*. ADAM is our only..."
 
 "It's *not* our only option," Jennifer interjected, stepping between them. Her
-voice was firm, siding with the General. "It's a risk we can't afford. If that
+voice was firm, siding with the general. "It's a risk we can't afford. If that
 thing is half as unstable as the reports say, turning it on in the middle of
 this crisis could be throwing gasoline on a fire. We don't even know if the
 'Friends' are *still watching*."
@@ -112,8 +112,7 @@ defense."
 
 Neither woman moved. Edith squared her shoulders, chin lifted in a sharp
 challenge, while Jennifer held the scientist's gaze with icy patience. Michael
-looked between them. The schism wasn't just on the screens anymore. It was
-sitting at their table.
+looked between them. The schism had moved from the screens to their table.
 
 "Sir," Michael said, breaking the silence. Arnold turned his glare on him. "Dr.
 Gibbons has a point. And so does Ms. Smith. But we're paralyzed. We're not
@@ -142,7 +141,7 @@ He'd be more effective here, providing a fresh set of eyes on the data we have,
 supporting us from the SCIF. He's not prejudiced by the project's history like
 Dr. Gibbons."
 
-The General considered it for a moment, his gaze shifting to Markham. The older
+The general considered it for a moment, his gaze shifting to Markham. The older
 man's shoulders dropped an inch. "That's a sound tactical decision, Lieutenant.
 Fine. Markham, you stay. You'll have full access to our internal database on
 the project. Find me something we missed."
@@ -152,7 +151,7 @@ assess the ADAM program. You will *not* interface with it, you will *not*
 attempt to reactivate it without my direct authorization. If you violate that
 order, I will personally have you arrested for treason. Is that clear, Doctor?"
 
-The General didn't wait for an answer. "Markham, you report to my adjutant. The
+The general didn't wait for an answer. "Markham, you report to my adjutant. The
 rest of you, get your gear."
 
 The door hissed shut, leaving the three of them in the silence. Jennifer shoved
@@ -160,8 +159,7 @@ her tablet into her case, keeping her back to the scientist. Edith didn't
 notice. She was already at the terminal, typing.
 
 Michael stared at the closed door. The name *Lazarus* turned over in his mind.
-He didn't feel like a soldier preparing for an operation. He felt like a man
-who had just volunteered for a suicide mission.
+He felt like a man who had just volunteered for a suicide mission.
 
 ---
 

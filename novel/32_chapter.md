@@ -3,14 +3,14 @@
 Night pressed against the farmhouse windows like a physical entity, vast and
 starless, swallowing the feeble yellow light spilling from the kitchen. Edith
 killed the engine to her car, the silence rushing back in, absolute and
-unnerving. Two cars sat parked haphazardly near the sagging porch, it did not
+unnerving. Two cars sat parked haphazardly near the sagging porch. It did not
 look like Michael was by himself. She had missed a number of Michael's messages
-while immersing herself with ADAM. The last message was brief. A command. Get
+while immersing herself in ADAM. The last message was brief. A command. Get
 to this location now.
 
 She got out, the damp, chilly air heavy with the smell of wet earth and
 something else, something metallic and faintly sweet that made her stomach
-clench. A long handled shovel leaned against the screen door leading to the
+clench. A long-handled shovel leaned against the screen door leading to the
 porch, its blade caked with clumps of fresh, black soil.
 
 She pushed open the unlocked front door, calling his name softly. "Michael?
@@ -52,10 +52,10 @@ trying to shake him fully awake, needing to break through the drunken haze.
 "Michael, look at me. What happened to Jennifer?"
 
 He flinched at her touch, pulling his arm away, his gaze suddenly sharp, filled
-with a sharp, acrid anger. "Dead," he spat, the word thick with whiskey and
-pain. "Shot. Right beside me. Out there." He gestured vaguely towards the
-windows. "Head just gone. One second she was talking, the next..." his voice
-broke, dissolving into a ragged choke.
+with an acrid anger. "Dead," he spat, the word thick with whiskey and pain.
+"Shot. Right beside me. Out there." He gestured vaguely towards the windows.
+"Head just gone. One second she was talking, the next..." his voice broke,
+dissolving into a ragged choke.
 
 Edith stared at him, horrified, trying to process the brutal imagery, the sheer
 violence of it. Shot? Here? "Who shot her, Michael? Was it an ambush? Did you
@@ -100,14 +100,13 @@ kitchen, confessing her burden, flashing sharp and painful in his mind. "She
 told me, just before, just before she died. She met this old man at the home
 where Sarah was. It sounded strange, improbable, but she said he just sat with
 her sister, calmed her right down when no one else could." He looked directly
-at Edith then, his gaze steady despite the tremor in his voice, needing her to
-understand the depth of Jennifer's sacrifice, the significance of her last
-thoughts. "He told her things, Edith. Said that loving Sarah, taking care of
-her, *that* was the most important work she could do. Not the mission, not the
-aliens, none of this global chaos mattered as much." His speech broke slightly,
-thick with unshed tears. "He told her that love was the only real thing, the
-anchor. And Jennifer, she believed him. Right before she died, walking out in
-that field, she told me it felt more true than anything else she knew."
+at Edith then, his gaze steady despite the tremor in his voice. "He told her
+things, Edith. Said that loving Sarah, taking care of her, *that* was the most
+important work she could do. Not the mission, not the aliens, none of this
+global chaos mattered as much." His speech broke slightly, thick with unshed
+tears. "He told her that love was the only real thing, the anchor. And
+Jennifer, she believed him. Right before she died, walking out in that field,
+she told me it felt more true than anything else she knew."
 
 He seemed to deflate then, both the anger and the brief connection to
 Jennifer's conviction draining away, leaving him folded in on himself. He
@@ -124,8 +123,8 @@ me."
 
 Edith unfolded the dirty single sheet torn from a notepad, her hands trembling
 now. She read Richard's rushed, urgent script under the dim kitchen light
-spilling into the room. She nodded her head back and forth, rereading the
-paper, as if the words would somehow change.
+spilling into the room. She shook her head, rereading the paper, as if the
+words would somehow change.
 
 Patches? Linked? Killed by ADAM? Brown covered it up? Stephan? The man who
 raised her? It wasn't possible. It was a lie. Some kind of terrible mistake.
@@ -136,10 +135,10 @@ for denial, for anything but the broken certainty she saw there. "My father
 died of a heart attack, from the stress of his work."
 
 "No," Michael said, his voice guttural, final. He told her then about the video
-call. The dead eyed mimicry of Richard Markham. The challenge question. The
+call. The dead-eyed mimicry of Richard Markham. The challenge question. The
 smirk that started just before the screen went black. The alert about the
 explosion at Delta Sigma. "I don't know what was on that video, but it was not
-Richard. No, " he whispered, " it was not him." Michael's gaze drifted off to
+Richard. No," he whispered, "it was not him." Michael's gaze drifted off to
 someplace else.
 
 It hit her then, the full, catastrophic weight of it. Stephan. All those years.
@@ -158,7 +157,7 @@ logical walls she had built around herself crumbled into dust.
 Michael saw her shatter, saw the unbearable weight land on her, and his own
 fragile control broke completely. A gut-wrenching sob escaped him, then
 another, tearing through the quiet room. He doubled over, lowering his head
-into his hands, the full horror of Jennifer's death, of Richards's fate, of his
+into his hands, the full horror of Jennifer's death, of Richard's fate, of his
 own failures crashing down on him in a tidal wave of guilt and despair and
 helpless rage.
 

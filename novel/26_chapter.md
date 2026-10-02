@@ -70,7 +70,7 @@ Edith broke the silence. Her voice was a whisper.
 eternal pain... Through me you pass among the lost people."
 
 Michael glanced sideways, confused. Edith's eyes were locked on the page, her
-finger tracing the lines. She wasn't just reading. She was reciting.
+finger tracing the lines as she recited them.
 
 "Justice moved my high maker..." she continued, her voice gaining a strange,
 hollow strength. "Divine power made me, Supreme wisdom, and primal love."
@@ -82,7 +82,7 @@ now."
 Edith didn't look up. Her finger kept moving, scratching against the rough
 paper. "I'm a biologist, Jennifer. I don't process trauma by shutting down. I
 analyze systems. Dante understood the architecture of consequence. It reminds
-me of Stephan and my father. I'm getting ready for the meeting in my own way.
+me of Stephan and my father. I'm getting ready for the meeting in my own way."
 
 "It's morbid," Jennifer said. "Abandon all hope, ye who enter here. Very
 uplifting. I've read the classics."
@@ -95,7 +95,7 @@ kind of family connection."
 
 The tapping of Jennifer's thumbs stopped instantly.
 
-"Don't you ever *fucking* say that to me again." Jennifer hissed. The silence
+"Don't you ever *fucking* say that to me again," Jennifer hissed. The silence
 stretched tight, brittle and dangerous.
 
 Michael looked in the rearview mirror. Jennifer had lowered the phone. She
@@ -228,7 +228,7 @@ that is treason. Arnold will bury us."
 
 Michael looked at the muted television. The world was burning.
 
-"We're already buried," Michael said. "Leave the General to me."
+"We're already buried," Michael said. "Leave the general to me."
 
 He grabbed the satellite phone and stepped onto the porch. The air was biting.
 He dialed.

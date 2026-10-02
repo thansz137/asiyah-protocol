@@ -5,8 +5,8 @@
 Prime Minister Marie Jacotin anchored the head of the mahogany table. Seventy
 years had refined her silhouette rather than eroded it. She wore severe black,
 a sharp contrast to the chaotic spread of dossiers before her. Her hair was a
-tight silver coil, her nails blood-red against the white papers. She didn't
-just lead the conference; she commanded the silence between the arguments.
+tight silver coil, her nails blood-red against the white papers. She commanded
+even the silence between the arguments.
 
 Down the length of the table, the monolithic bloc of dignitaries fractured into
 casual clusters. Portfolios snapped shut. Shoulders dropped. The air in the

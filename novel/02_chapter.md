@@ -100,28 +100,27 @@ then we regroup and wait for new orders."
 "Anything else?"
 
 "That's it. It would be best if we both studied up on Mr. Miles." Jennifer
-lightly touched his knee. "I know this is frustrating Mike, I really do. We're
+lightly touched his knee. "I know this is frustrating, Mike, I really do. We're
 in the same boat here; I hope we can work together on this."
 
 Michael met her gaze. *She's good. And right.* *No point in blaming the
 messenger.* "Of course. We'll get through this." Michael smiled as he opened
 the dossier, ignoring the drop in his gut as the jet took off.
 
-A puffy face looked up at him from a Driver's License photo; the man's hairline
+A puffy face looked up at him from a driver's license photo; the man's hairline
 in full retreat. The next several pages contained nothing but cold facts:
 forty-two years old, married with two daughters, a college-educated CPA.
 Nothing reached out to grab Michael's attention.
 
-The next section was a digital vivisection of the Miles family. It didn't just
-list websites visited; it correlated the millisecond latency in Todd's
-keystrokes against his smart-watch biometrics to model his decision-making
-tree. A sidebar graph predicted, with 99.8% confidence, exactly which route
-Todd would drive home and what brand of milk he would buy when he stopped for
-gas. Michael felt a cold prickle of sweat. This wasn't just data aggregation;
-it was mathematical determinism. The machine knew Todd better than Todd knew
-himself. And looking at the timestamp, this entire profile was complex enough
-to take a team of psychologists weeks to compile, yet it had been generated in
-under four minutes.
+The next section was a digital vivisection of the Miles family. It correlated
+the millisecond latency in Todd's keystrokes against his smart-watch biometrics
+to model his decision-making tree. A sidebar graph predicted, with 99.8%
+confidence, exactly which route Todd would drive home and what brand of milk he
+would buy when he stopped for gas. Michael felt a cold prickle of sweat. This
+wasn't just data aggregation; it was mathematical determinism. The machine knew
+Todd better than Todd knew himself. And looking at the timestamp, this entire
+profile was complex enough to take a team of psychologists weeks to compile,
+yet it had been generated in under four minutes.
 
 The report continued, breaking Todd down into raw metrics. Introvert. Craves
 stability. Strong numerical talent. Politically liberal. Fiscally conservative.

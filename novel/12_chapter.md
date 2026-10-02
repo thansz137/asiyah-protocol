@@ -63,7 +63,7 @@ whatever he wants?"
 
 "No. But we can meet them halfway," Rich replied, his voice shaking slightly as
 the adrenaline of his speech wore off. "Todd's request to see his family wasn't
-a threat. It was a human request. Did we really have to deny him?"
+a threat but a very human request. Did we really have to deny him?"
 
 "That wasn't our call," Michael said. "But we need to move forward. If access
 to the family is the lever, maybe we pull it."
@@ -114,7 +114,7 @@ And if there is a process, there is a footprint."
 
 He turned to Jennifer. "Test the theory. Bring up the signal data from the Oval
 Office. The one hundred thirty-seven count. Then overlay the medical telemetry
-for the President's daughter. Do we even have access to that?"
+for the president's daughter. Do we even have access to that?"
 
 "We do," Jennifer said. She didn't look up, fingers flying across the keyboard.
 "With FPCON Delta active, Walter Reed is piping all vital telemetry into the
@@ -129,8 +129,7 @@ frantic, thready rhythm of a young girl's brain waves.
 A massive red spike erupted from Todd's scan. *One hundred thirty-seven.*
 
 In the exact same microsecond, the girl's scan snapped into the violent rhythm.
-Her brain waves spiked in perfect unison with his. It wasn't just a reaction.
-It was a mirror.
+Her brain waves spiked in perfect unison with his. A mirror.
 
 "It is synchronization," Edith whispered. The color had drained from her face.
 "The signal manipulating his mind is broadcasting to hers." She stepped closer

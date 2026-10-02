@@ -48,7 +48,7 @@ A bead of sweat rolled from his temple. Cold. He looked at his generals. Every
 eye fixed on him. Waiting for the signal. For the key. Permission to erase
 America.
 
-"Maybe it's a mistake." He whispered to himself.
+"Maybe it's a mistake," he whispered to himself.
 
 "Sir, there's no time."
 

@@ -8,16 +8,16 @@ onlookers. Helicopters hovered above the pandemonium like angry wasps,
 looking for dangerous needles in an unkempt haystack.
 
 His escorts bullied their way through, eventually bringing him to a room above
-the main assembly. Inside, a large window provided a full view to the floor and
+the main assembly. Inside, a large window provided a full view of the floor and
 podium below, while imposing television screens covered the walls, providing
 close-up views of the podium and main microphone. Michael stood by the window,
-watching a river of attendees trickle in the room below, collecting into pools
-of excited gossip.
+watching a river of attendees trickle into the room below, collecting into
+pools of excited gossip.
 
 An hour later, his team entered the room, a collective look of relief on their
 faces. Rich grabbed Michael's extended hand and pulled him into a brief, but
 strong hug. The scientist's relief to see Michael and excitement for this
-historical event could barely be contained. "It's good to see you, Mike!"
+historic event could barely be contained. "It's good to see you, Mike!"
 
 "You too, Rich. It's good to see all of you!" Michael caught Jennifer's eyes in
 a silent greeting.
@@ -39,7 +39,7 @@ moment in human history. No politician worth their salt would miss this."
 
 Michael remained silent, his eyes fixed on the massive screens. The
 high-definition feed cut to the stage entrance as the procession began. The US
-President walked out first, followed by the leaders of the G7 nations. They
+president walked out first, followed by the leaders of the G7 nations. They
 moved with stiff, synchronized purpose.
 
 Behind them came the civilians. Todd Miles and ten others filed in to take the
@@ -67,7 +67,7 @@ mechanical grace. Her silver hair was coiled tight against her skull, and her
 blood-red nails gripped the lectern. She kept her introduction short, stating
 only that a milestone in understanding had been reached. She stepped back.
 
-The US President approached the microphone. He did not speak of friendship or
+The US president approached the microphone. He did not speak of friendship or
 brothers. He looked at the camera with haunted eyes, the deep lines of his face
 illuminated by the harsh lights. "My fellow citizens," he began. "For
 generations, we have looked to the stars and wondered. Today, the silence has
@@ -108,10 +108,11 @@ Finally, Todd Miles stepped to the main podium. He adjusted the microphone with
 a hand that trembled slightly. The heavy foundation on his face cracked near
 his jaw as he spoke.
 
-"Our Friends have a message," Todd said. His voice was not the dry rasp from
-the facility. It was deep and resonant. "If the system cannot correct itself,
-external correction will be applied. If humanity chooses to be a cancer, the
-host will be cured. We will be removed. And other life will be given a chance."
+"Our Friends have a message," Todd said. The dry rasp from the facility was
+gone, replaced by a deep and resonant voice. "If the system cannot correct
+itself, external correction will be applied. If humanity chooses to be a
+cancer, the host will be cured. We will be removed. And other life will be
+given a chance."
 
 The silence following the ultimatum was absolute. Then, the signal cut.
 
@@ -142,8 +143,7 @@ assembly as the audience jumped out of their seats and into the aisles in a
 desperate attempt to flee. 
 
 Chaos erupted below. Security teams collided with the mob in a violent wash of
-bodies. The screams were not human anymore. They were the sounds of animals
-trapped in a burning barn.
+bodies. The screams had become the sounds of animals trapped in a burning barn.
 
 "Mike, we need to move," Rich yelled, his voice cracking. "We need to go!"
 
@@ -156,8 +156,8 @@ slaughter.
 
 The Friends were right. The equation was terminal.
 
-He felt a hand grip his shoulder. Small. Firm. Jennifer. She wasn't running.
-She was standing her ground, waiting for him.
+He felt a hand grip his shoulder. Small. Firm. Jennifer. She stood her ground,
+waiting for him.
 
 Michael forced his eyes back to the floor. He looked past the violence. He
 forced himself to filter the data. To find the outlier.

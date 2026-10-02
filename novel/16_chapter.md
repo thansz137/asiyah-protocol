@@ -46,7 +46,7 @@ telemetry results that meant nothing to him.
 
 Rich and Edith leaned into their screens, silence swallowing the room.
 
-Jennifer swiveled to Michael. "Three days ago, the President ordered a priority
+Jennifer swiveled to Michael. "Three days ago, the president ordered a priority
 lockout for NASA, commanding a hard slew to specific coordinates. He issued the
 order four minutes *before* the signal arrived."
 
@@ -91,7 +91,7 @@ primes all the way to one hundred thirty-seven."
 
 Michael looked at them both.
 
-"Richard Feynman," she said. "My father loved that quote. I was eight years
+"Richard Feynman," Edith said. "My father loved that quote. I was eight years
 old. He was scribbling numbers on a napkin at dinner, trying to explain the
 universe to me. He told me one-three-seven was the magic number. The boundary
 where physics breaks down into faith." She touched the tip of her nose, a faint
@@ -117,8 +117,7 @@ knowing exactly where we'd be standing today to catch it?"
 Michael broke the silence. "Is there any version of this where nature did it by
 accident?"
 
-"Physics doesn't count," Edith said. "It repeats. This isn't a heartbeat. It is
-a broadcast."
+"Physics doesn't count," Edith said. "It repeats. This is a broadcast."
 
 "It confirms the biological data," Rich said.
 
@@ -131,7 +130,7 @@ She stood up. "International SIGINT lit up. Every telescope that pivoted heard
 it."
 
 "There is a pattern," Jennifer said. Her face was grave. "Every order came from
-the executive level. Direct from the top. In our case, the President."
+the executive level. Direct from the top. In our case, the president."
 
 "Based on what intelligence?" Michael asked.
 
@@ -141,7 +140,7 @@ up and pointed their ears at the exact same coordinate."
 Edith cleared her throat. "Todd confirmed there were eleven other envoys. We
 assumed they were civilians."
 
-"But the President knew where to look three days ago," Michael said. "Before
+"But the president knew where to look three days ago," Michael said. "Before
 Todd was even detained."
 
 "Which means he isn't relying on our intelligence," Edith said. "He has his own

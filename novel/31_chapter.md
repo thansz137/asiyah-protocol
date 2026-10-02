@@ -15,7 +15,7 @@ porch steps, unlocked the stiff front door, and stepped inside. The house was
 choked with shadows in the faint light filtering through grimy windows. He
 found the breaker box, flipped the main switch. Lights flickered weakly,
 revealing rooms shrouded in dusty sheets, ghosts of furniture beneath. He made
-his way to the kitchen, found a half empty bottle of whiskey left from God
+his way to the kitchen, found a half-empty bottle of whiskey left from God
 knows when, poured a generous measure into a smudged glass. He needed the burn.
 He needed the quiet. He needed to think.
 
@@ -53,33 +53,31 @@ accepted the glass of whiskey he poured for her.
 
 She shook her head, taking a long sip of the whiskey, the burn momentarily
 steadying her. "I almost didn't, Mike." She looked down into the amber liquid,
-swirling it gently. "My sister, Sarah, she's in a residential home upstate.
-Severely autistic, nonverbal. Developmentally, she's like a toddler, needs
-constant care." The words came out slowly, measured, clearly difficult for her
-to share. "My parents died years ago when I was in college. There was no one
-else left. Just me. I've never told anyone at work." She met his gaze briefly,
-a flicker of vulnerability showing. "It always seemed like admitting a
-weakness, something personal I couldn't afford to show in our line of work."
+swirling it gently. "Sarah's severely autistic, nonverbal. Developmentally,
+she's like a toddler, needs constant care." The words came out slowly,
+measured, clearly difficult for her to share. "My parents died years ago when I
+was in college. There was no one else left. Just me. I've never told anyone at
+work." She met his gaze briefly, a flicker of vulnerability showing. "It always
+seemed like admitting a weakness, something personal I couldn't afford to show
+in our line of work."
 
 Michael listened quietly, understanding the immense pressure she must have been
 under, the constant compartmentalization.
 
 With a strange mix of residual wonder and weariness, she looked up. "But the
-strangest thing happened. When I arrived at the home just before driving here,
-Sarah was completely calm. Peaceful, like I haven't seen her in years. There
-was this old man sitting with her, holding her hand. Said he just wandered in
-when he heard her distress and tried to help." She paused, grappling with the
-memory, the sheer unlikelihood of it. "He spoke with me for a while before he
-left. Said some things, about finding purpose in love, in duty, even when
-everything feels like it's falling apart. About finding the Creator hidden
-right here, in taking care of Sarah." Her voice dropped, became almost
-reverent. "He said love was the only thing that's real, Mike. That in all the
-chaos, all the fear, the one anchor we have is love. Simple love. It sounds
-crazy, I know, especially now, but it felt right somehow. Profoundly right. But
-still, your message, Mike. It seemed like *this* mattered more right now, on a
-different, critical scale. After everything the old man told me, I didn't want
-to go, to leave Sarah again. I think he saw my conflict. He told me to go. That
-everything would work out as it should. That I would take Sarah in my heart."
+strangest thing happened." She told him about the old man she'd found sitting
+with Sarah, holding her hand, who said he had simply wandered in when he heard
+her distress. How calm her sister had been, calmer than Jennifer had seen her
+in years. How he had talked with her for a long while, about love and duty,
+about finding the Creator hidden right here, in taking care of Sarah. Her voice
+dropped, became almost reverent. "He said love was the only thing that's real,
+Mike. That in all the chaos, all the fear, the one anchor we have is love.
+Simple love. It sounds crazy, I know, especially now, but it felt right
+somehow. Profoundly right. But still, your message, Mike. It seemed like *this*
+mattered more right now, on a different, critical scale. After everything the
+old man told me, I didn't want to go, to leave Sarah again. I think he saw my
+conflict. He told me to go. That everything would work out as it should. That I
+would take Sarah in my heart."
 
 He nodded, absorbing her account. The story of the serene old man sounded like
 a fragment from another tale, a quiet miracle dropped briefly into their harsh
@@ -112,9 +110,10 @@ to choose between Sarah and the mission, between duty out there and duty here.
 But he said there's only one duty that matters." She looked up at Michael, her
 eyes bright with unshed tears. "To love. That's it. Everything else, the work,
 the crisis, the fear, it all falls away. But love remains. Love is what anchors
-us when nothing else makes sense." Her voice trailed off slightly. She leaned
-forward, resting her forehead against his hand where it still covered hers, her
-shoulders shaking with quiet sobs, a release of tension held for years.
+us when nothing else makes sense." Her voice trailed off slightly. She reached
+for his hand across the table and leaned forward, resting her forehead against
+it, her shoulders shaking with quiet sobs, a release of tension held for
+years.
 
 He moved around the table, knelt beside her chair, put his arms around her. She
 clung to him, letting go of the stress, the fear, the crushing loneliness she
@@ -177,9 +176,9 @@ facing." She squeezed his hand, a small, firm pressure. "But I can't shake it,
 Mike. It felt true. More real than anything else right now."
 
 She turned to face him, stopping in the middle of the field, the fog swirling
-gently around their waists. She looked deeply into his eyes. "When I got there
-yesterday, Sarah was so calm. Utterly peaceful. She smiled when she saw me. He
-was holding her hand before he left. And she looked happy, Mike. Truly happy."
+gently around their waists. She looked deeply into his eyes. "When I left, Sarah
+was smiling. The old man was still holding her hand. She looked happy, Mike.
+Truly happy."
 
 A sudden, warm, wet mist sprayed across his face, his neck, impossibly obscene
 in the cool air. Simultaneously, an immense, jarring force yanked Jennifer's

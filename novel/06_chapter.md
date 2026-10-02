@@ -2,8 +2,8 @@
 
 Michael sat in a windowless room beneath the White House, the sterile hum of
 fluorescents magnifying his headache. The reality of alien contact receded,
-eclipsed by the memory of his own blunder upstairs. The President had dismissed
-the breach of protocol, but Michael doubted the General would be so forgiving.
+eclipsed by the memory of his own blunder upstairs. The president had dismissed
+the breach of protocol, but Michael doubted the general would be so forgiving.
 
 General Arnold entered and dropped heavily into the chair opposite Michael. He
 placed an orange prescription bottle on the table where it rattled against the
@@ -27,13 +27,13 @@ Arnold studied him. "You shouldn't be here, Lieutenant. You realize that?"
 
 "Yes, sir."
 
-"The President has decided, against my judgment, that you remain involved. So
+"The president has decided, against my judgment, that you remain involved. So
 let's address the elephant in the room."
 
 Michael remained silent.
 
 "I don't like it. But you are on the team now. Just remember one thing. All
-communication with the President goes through me. Understood?"
+communication with the president goes through me. Understood?"
 
 "Understood, sir." Michael hesitated, then pushed forward. "But I'm struggling
 to understand my role. You said the HAC selected me. After what happened
@@ -43,15 +43,15 @@ Arnold's eyes narrowed. "The HAC picked you. That is a fact. I don't deal in
 mistakes, Lieutenant. I deal in outcomes. And you are the outcome I have been
 given."
 
-"Why did the President override you?" Michael asked.
+"Why did the president override you?" Michael asked.
 
-Arnold leaned back. "The President found the HAC's 'impartiality' appealing. He
+Arnold leaned back. "The president found the HAC's 'impartiality' appealing. He
 wanted his cognitive outlier. I wanted a military presence. Someone who
 understands the chain of command. Sending a military attaché was my condition.
 You were the compromise."
 
-Michael absorbed this. He wasn't a choice. He was a bargaining chip. "Can you
-tell me if the contact was directed solely at us?"
+Michael absorbed this. He was a bargaining chip. "Can you tell me if the
+contact was directed solely at us?"
 
 "Nothing is confirmed." Arnold rubbed his thumb against his knuckles. "But
 signal intelligence shows massive spikes in encrypted traffic. Beijing. Moscow.
@@ -60,10 +60,10 @@ Contact. It's a race for the greatest strategic asset in history."
 
 "Sir, do you believe it? Do you really think alien beings are making contact?"
 
-The General looked at his hands. "I see two possibilities. Either there are
+The general looked at his hands. "I see two possibilities. Either there are
 entities trying to speak with us. Or someone has successfully executed the most
 sophisticated psychological operation in history against the sitting
-President." He looked up, his eyes cold. "If it is the latter, the Oval Office
+president." He looked up, his eyes cold. "If it is the latter, the Oval Office
 is compromised. And we are already at war."
 
 The bitter taste of the amphetamines rose in Michael's throat. His heart rate

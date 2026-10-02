@@ -57,7 +57,7 @@ Michael punched the mute button. "Thoughts?"
 *The military doesn't do the right thing,* Michael thought. *We do the
 necessary thing.*
 
-"Grant." Arnold was back. "The President authorized the move. We're moving the
+"Grant." Arnold was back. "The president authorized the move. We're moving the
 family to the Beltway facility. Todd meets them there."
 
 "Copy that, General."
@@ -84,7 +84,7 @@ start with the source."
 
 "Meaning?"
 
-"The President," she said. "He's hiding the contact method. Why?"
+"The president," she said. "He's hiding the contact method. Why?"
 
 "He withheld that deliberately," Jennifer said. "We don't have the authority to
 audit the Commander-in-Chief."
@@ -106,14 +106,14 @@ Someone will know we looked."
 
 "Can we do it?"
 
-Jennifer hesitated. She wasn't looking at the screen anymore; she was looking
-at the rank insignia on his chest. "I can try. But once I start, there is a
-digital footprint. Even if I wipe it, a deep audit will find us."
+Jennifer hesitated. Her eyes moved from the screen to the rank insignia on his
+chest. "I can try. But once I start, there is a digital footprint. Even if I
+wipe it, a deep audit will find us."
 
 She meant *court-martial*.
 
 Michael looked at the dark screen of the secure phone. Arnold wanted
-weaknesses. The President was hiding the catalyst. The girl was dying.
+weaknesses. The president was hiding the catalyst. The girl was dying.
 Following orders meant flying blind.
 
 He looked back at Jennifer.
