@@ -196,3 +196,4 @@ with any other Reshimu repositories.
 * 07/12/2026: [Deepseek](2026-07-12_deepseek.md)
 * 07/29/2026: [Anthropic Claude Opus 5.0](2026-07-29_anthropic_claude_opus_5.md)
 * 09/09/2026: [OpenAI GPT 6](2026-09-09_openai_gpt_6_astra.md)
+* 10/13/2026: [Google Gemini 4.0 Argon](2026-10-13_google_gemini_4_argon.md)
