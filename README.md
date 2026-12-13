@@ -87,7 +87,7 @@ thought experiments to ground the argument in lived experience:
 best read after the essays for those who want the underlying principles.
 
 *The Axle* is available in [Markdown](axle.md) or
-[HTML/PDF](https://contemplaria.com/asiyah/).
+[HTML/PDF](https://contemplaria.com/essays/the-axle/).
 
 
 ## The Novel
