@@ -80,9 +80,15 @@ thought experiments to ground the argument in lived experience:
 * [The Creator's Debt](essays/the_creators_debt.md)
 * [Why Now?](essays/why_now.md)
 
-**Philosophical Foundation:** [The Axle](axle.md) provides the technical,
-Buddhist sutta framework on which these essays rest. It is best read after the
-essays for those who want the underlying mechanics.
+
+### The Axle: The Philosophical Foundation
+
+*The Axle* provides the Buddhist framework on which these essays rest. It is
+best read after the essays for those who want the underlying principles.
+
+*The Axle* is available in [Markdown](axle.md) or
+[HTML/PDF](https://contemplaria.com/asiyah/).
+
 
 ## The Novel
 
